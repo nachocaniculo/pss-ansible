@@ -1,0 +1,20 @@
+- hosts: vagrant1
+  name: install httpd and modify
+  tasks:
+    - name: Install Apache HTTPD
+      yum:
+        name: httpd
+        state: present
+
+    - name: Ensure httpd is running
+      service:
+        name: httpd
+        state: started
+        enabled: yes
+    - name: Copy config file
+      copy:
+        src: files/defaultindex.html
+        dest: /var/www/html
+        owner: root
+        group: root
+        mode: '0644'

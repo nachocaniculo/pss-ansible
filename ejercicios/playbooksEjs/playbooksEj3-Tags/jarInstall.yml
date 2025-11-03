@@ -1,0 +1,40 @@
+- hosts: vagrant1
+  name: Install Jar File
+  tasks:
+    - name: Install Java
+      yum:
+        name: java-1.8.0-openjdk-devel
+        state: present
+      become: yes
+
+    - name: Move Jar
+      copy:
+        src: ./spring-boot-hello-world-example-0.0.1-SNAPSHOT.jar
+        dest:  /home/vagrant/holamundo.jar
+        mode: '0644'
+
+    - name: Execute Jar In Background
+      shell: nohup java -jar /home/vagrant/holamundo.jar > /home/vagrant/holamundo.log 2>&1 &
+      args:
+        chdir: /home/vagrant
+
+    - name: Wait For Port 8080
+      wait_for:
+        host: 127.0.0.1
+        port: 8080
+        timeout: 30
+
+    - name: Check If App Is Responding On Port 8080
+      uri:
+        url: http://vagrant1:8080
+        method: GET
+        return_content: yes
+      register: response
+      delegate_to: localhost
+
+    - name: Show If App Is Online
+      debug:
+        msg: "{{ 'online' if response.status == 200 else 'not running' }}"
+
+    - name: Kill Process
+      shell: pkill -f 'holamundo.jar'

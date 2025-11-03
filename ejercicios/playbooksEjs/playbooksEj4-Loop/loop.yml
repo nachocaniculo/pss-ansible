@@ -1,0 +1,19 @@
+- name: Install Packages With Loop
+  hosts: database_prod
+  tasks:
+    - name: Install MariaDB
+      yum:
+        name: "{{ item }}"
+        state: present
+      loop:
+        - mariadb-server
+        - mariadb
+      become: yes
+      when: ansible_facts.os_family == "RedHat"
+
+    - name: Ensure MariaDB Service Is Running And Enabled
+      systemd:
+        name: mariadb
+        state: started
+        enabled: yes
+      become: yes

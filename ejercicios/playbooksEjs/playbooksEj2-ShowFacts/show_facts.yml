@@ -1,0 +1,9 @@
+- name: Show Facts
+  hosts: vagrant1
+  tasks:
+    - name: Get
+      setup:
+
+    - name: Show
+      debug:
+        var: ansible_facts	

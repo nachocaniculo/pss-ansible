@@ -1,0 +1,5 @@
+# Managed by Ansible – do not edit manually
+[mysqld]
+port = {{ mysql_port | default(3306) }}
+bind-address = {{ bind_address | default('127.0.0.1') }}
+query_cache_limit = {{ query_cache_limit | default('1M') }}

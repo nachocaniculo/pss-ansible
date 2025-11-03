@@ -1,0 +1,17 @@
+- name: Show Specific Facts
+  hosts: vagrant1
+  tasks:
+    - name: Get Facts
+      setup:
+
+    - name: Show Facts
+      debug:
+        msg: |
+          Hostname: {{ ansible_hostname }}
+          FQDN: {{ ansible_fqdn }}
+          Python: {{ ansible_python.version }}
+          CPU: {{ ansible_processor_vcpus }}
+          Memory: {{ ansible_memtotal_mb }} MB
+    
+    - name: Ansible Local Variable
+      debug: var=ansible_local

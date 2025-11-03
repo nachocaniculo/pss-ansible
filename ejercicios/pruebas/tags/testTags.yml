@@ -1,0 +1,17 @@
+- hosts: localhost
+  name: testTags
+  tasks:
+    - name: Install httpd
+      yum:
+        name: httpd
+        state: present
+      become: yes
+      tags:
+        testInstall
+    - name: Ensure httpd is running
+      service:
+        name: httpd
+        state: started
+        enabled: yes
+      tags:
+        testTag

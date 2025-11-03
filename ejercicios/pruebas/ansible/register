@@ -1,0 +1,11 @@
+- hosts: localhost
+  connection: local
+  name: prueba request
+  tasks:
+    - name: probar url
+      uri:
+        url: https://google.com
+      register: result
+
+    - name: mostrar
+      debug: var=result

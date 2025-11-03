@@ -1,0 +1,141 @@
+2025-10-30 11:00:47,878 p=7131 u=vagrant n=ansible | ERROR! We were unable to read either as JSON nor YAML, these are the errors we got from each:
+JSON: Expecting value: line 1 column 1 (char 0)
+
+Syntax Error while loading YAML.
+  found unacceptable key (unhashable type: 'AnsibleMapping')
+
+The error appears to be in '/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.yml': line 13, column 17, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+        name: samba
+        state: {{ install_state }}
+                ^ here
+We could be wrong, but this one looks like it might be an issue with
+missing quotes. Always quote template expression brackets when they
+start a value. For instance:
+
+    with_items:
+      - {{ foo }}
+
+Should be written as:
+
+    with_items:
+      - "{{ foo }}"
+
+2025-10-30 11:01:05,249 p=7145 u=vagrant n=ansible | ERROR! We were unable to read either as JSON nor YAML, these are the errors we got from each:
+JSON: Expecting value: line 1 column 1 (char 0)
+
+Syntax Error while loading YAML.
+  found unacceptable key (unhashable type: 'AnsibleMapping')
+
+The error appears to be in '/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.yml': line 13, column 17, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+        name: samba
+        state: {{ install_state }}
+                ^ here
+We could be wrong, but this one looks like it might be an issue with
+missing quotes. Always quote template expression brackets when they
+start a value. For instance:
+
+    with_items:
+      - {{ foo }}
+
+Should be written as:
+
+    with_items:
+      - "{{ foo }}"
+
+2025-10-30 11:01:50,296 p=7168 u=vagrant n=ansible | ERROR! We were unable to read either as JSON nor YAML, these are the errors we got from each:
+JSON: Expecting value: line 1 column 1 (char 0)
+
+Syntax Error while loading YAML.
+  found unacceptable key (unhashable type: 'AnsibleMapping')
+
+The error appears to be in '/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.yml': line 13, column 17, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+        name: samba
+        state: {{ install_state }}
+                ^ here
+We could be wrong, but this one looks like it might be an issue with
+missing quotes. Always quote template expression brackets when they
+start a value. For instance:
+
+    with_items:
+      - {{ foo }}
+
+Should be written as:
+
+    with_items:
+      - "{{ foo }}"
+
+2025-10-30 11:02:44,158 p=7172 u=vagrant n=ansible | PLAY [Install a samba server] ***********************************************************************************************************************************************************************************
+2025-10-30 11:02:44,172 p=7172 u=vagrant n=ansible | TASK [Gathering Facts] ******************************************************************************************************************************************************************************************
+2025-10-30 11:02:47,368 p=7172 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 11:02:48,210 p=7172 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 11:02:48,238 p=7172 u=vagrant n=ansible | TASK [Install samba] ********************************************************************************************************************************************************************************************
+2025-10-30 11:03:08,253 p=7172 u=vagrant n=ansible | changed: [vagrant2]
+2025-10-30 11:03:15,444 p=7172 u=vagrant n=ansible | changed: [vagrant1]
+2025-10-30 11:03:15,454 p=7172 u=vagrant n=ansible | TASK [Install firewalld] ****************************************************************************************************************************************************************************************
+2025-10-30 11:03:17,288 p=7172 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 11:03:18,047 p=7172 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 11:03:18,053 p=7172 u=vagrant n=ansible | TASK [Debug install_state variable] *****************************************************************************************************************************************************************************
+2025-10-30 11:03:18,082 p=7172 u=vagrant n=ansible | ok: [vagrant1] => {
+    "msg": "The state for the samba service is installed"
+}
+2025-10-30 11:03:18,084 p=7172 u=vagrant n=ansible | ok: [vagrant2] => {
+    "msg": "The state for the samba service is installed"
+}
+2025-10-30 11:03:18,090 p=7172 u=vagrant n=ansible | TASK [Start firewalld] ******************************************************************************************************************************************************************************************
+2025-10-30 11:03:19,226 p=7172 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 11:03:19,239 p=7172 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 11:03:19,243 p=7172 u=vagrant n=ansible | TASK [Configure firewall for samba] *****************************************************************************************************************************************************************************
+2025-10-30 11:03:22,629 p=7172 u=vagrant n=ansible | changed: [vagrant2]
+2025-10-30 11:03:22,945 p=7172 u=vagrant n=ansible | changed: [vagrant1]
+2025-10-30 11:03:22,952 p=7172 u=vagrant n=ansible | TASK [Deliver samba config] *************************************************************************************************************************************************************************************
+2025-10-30 11:03:23,199 p=7172 u=vagrant n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: If you are using a module and expect the file to exist on the remote, see the remote_src option
+2025-10-30 11:03:23,200 p=7172 u=vagrant n=ansible | fatal: [vagrant1]: FAILED! => {"changed": false, "msg": "Could not find or access 'samba.j2'\nSearched in:\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/templates/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/templates/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.j2 on the Ansible Controller.\nIf you are using a module and expect the file to exist on the remote, see the remote_src option"}
+2025-10-30 11:03:23,251 p=7172 u=vagrant n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: If you are using a module and expect the file to exist on the remote, see the remote_src option
+2025-10-30 11:03:23,252 p=7172 u=vagrant n=ansible | fatal: [vagrant2]: FAILED! => {"changed": false, "msg": "Could not find or access 'samba.j2'\nSearched in:\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/templates/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/templates/samba.j2\n\t/home/vagrant/ejercicios/playbooksEjs/playbooksEj12-TroubleShoot/samba.j2 on the Ansible Controller.\nIf you are using a module and expect the file to exist on the remote, see the remote_src option"}
+2025-10-30 11:03:23,254 p=7172 u=vagrant n=ansible | PLAY RECAP ******************************************************************************************************************************************************************************************************
+2025-10-30 11:03:23,254 p=7172 u=vagrant n=ansible | vagrant1                   : ok=6    changed=2    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2025-10-30 11:03:23,255 p=7172 u=vagrant n=ansible | vagrant2                   : ok=6    changed=2    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2025-10-30 12:49:31,709 p=7346 u=vagrant n=ansible | PLAY [Install a samba server] ***********************************************************************************************************************************************************************************
+2025-10-30 12:49:31,726 p=7346 u=vagrant n=ansible | TASK [Gathering Facts] ******************************************************************************************************************************************************************************************
+2025-10-30 12:49:40,988 p=7346 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 12:49:41,711 p=7346 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 12:49:41,744 p=7346 u=vagrant n=ansible | TASK [Install samba] ********************************************************************************************************************************************************************************************
+2025-10-30 12:49:49,637 p=7346 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 12:49:49,945 p=7346 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 12:49:49,956 p=7346 u=vagrant n=ansible | TASK [Install firewalld] ****************************************************************************************************************************************************************************************
+2025-10-30 12:49:52,662 p=7346 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 12:49:52,666 p=7346 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 12:49:52,673 p=7346 u=vagrant n=ansible | TASK [Debug install_state variable] *****************************************************************************************************************************************************************************
+2025-10-30 12:49:52,699 p=7346 u=vagrant n=ansible | ok: [vagrant1] => {
+    "msg": "The state for the samba service is installed"
+}
+2025-10-30 12:49:52,705 p=7346 u=vagrant n=ansible | ok: [vagrant2] => {
+    "msg": "The state for the samba service is installed"
+}
+2025-10-30 12:49:52,712 p=7346 u=vagrant n=ansible | TASK [Start firewalld] ******************************************************************************************************************************************************************************************
+2025-10-30 12:49:55,360 p=7346 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 12:49:55,571 p=7346 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 12:49:55,579 p=7346 u=vagrant n=ansible | TASK [Configure firewall for samba] *****************************************************************************************************************************************************************************
+2025-10-30 12:49:57,462 p=7346 u=vagrant n=ansible | ok: [vagrant2]
+2025-10-30 12:49:57,486 p=7346 u=vagrant n=ansible | ok: [vagrant1]
+2025-10-30 12:49:57,503 p=7346 u=vagrant n=ansible | TASK [Deliver samba config] *************************************************************************************************************************************************************************************
+2025-10-30 12:49:59,936 p=7346 u=vagrant n=ansible | changed: [vagrant2]
+2025-10-30 12:49:59,962 p=7346 u=vagrant n=ansible | changed: [vagrant1]
+2025-10-30 12:49:59,972 p=7346 u=vagrant n=ansible | TASK [Start samba] **********************************************************************************************************************************************************************************************
+2025-10-30 12:50:02,688 p=7346 u=vagrant n=ansible | changed: [vagrant1]
+2025-10-30 12:50:03,024 p=7346 u=vagrant n=ansible | changed: [vagrant2]
+2025-10-30 12:50:03,095 p=7346 u=vagrant n=ansible | PLAY RECAP ******************************************************************************************************************************************************************************************************
+2025-10-30 12:50:03,095 p=7346 u=vagrant n=ansible | vagrant1                   : ok=8    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-10-30 12:50:03,095 p=7346 u=vagrant n=ansible | vagrant2                   : ok=8    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

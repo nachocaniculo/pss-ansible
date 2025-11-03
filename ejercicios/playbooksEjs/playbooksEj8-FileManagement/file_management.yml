@@ -1,0 +1,43 @@
+- name: File Management
+  hosts: servers
+  become: yes
+
+  tasks:
+    - name: Retrieve Log File
+      fetch:
+        src: /var/log/secure
+        dest: ~/logs/
+        flat: yes    
+
+    - name: Create Files Dir
+      file:
+        path: "/home/vagrant/files"
+        state: directory
+        owner: vagrant
+        group: vagrant
+        mode: '0755'
+
+    - name: Add line to files/users.txt
+      lineinfile:
+        path: "/home/vagrant/files/users.txt"
+        line: "This line was aded by the lineinfile module"
+        state: present
+        create: yes
+
+    - name: Copy /etc/passwd to server's ~/files
+      copy:
+        src: /etc/passwd
+        dest: "/home/vagrant/files/passwd"
+        owner: vagrant
+        group: vagrant 
+        mode: '0644'
+
+    - name: Add line to files/passwd
+      lineinfile:
+        path: "/home/vagrant/files/passwd"
+        line: "{{ item }}"
+        state: present
+        create: yes
+      loop:
+        - "This block of text consists of two lines."
+        - "They have been added by the blockinfile module"

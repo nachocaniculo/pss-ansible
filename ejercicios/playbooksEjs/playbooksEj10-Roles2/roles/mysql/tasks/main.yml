@@ -1,0 +1,17 @@
+- name: Install MySQL
+  ansible.builtin.package:
+    name: "{{ mysql_package }}"
+    state: present
+  notify: Start MySQL service
+
+- name: Ensure /etc/mysql exists
+  ansible.builtin.file:
+    path: /etc/mysql
+    state: directory
+    mode: '0755'
+
+- name: Copy config my.cnf
+  ansible.builtin.template:
+    src: my.cnf.j2
+    dest: /etc/mysql/my.cnf
+  notify: Restart MySQL

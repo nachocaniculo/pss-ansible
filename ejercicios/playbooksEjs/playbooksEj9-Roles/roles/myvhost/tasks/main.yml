@@ -1,0 +1,27 @@
+---
+- name: Install httpd
+  yum:
+    name: httpd
+    state: present
+
+- name: Enable and start httpd
+  service:
+    name: httpd
+    state: started
+    enabled: true
+
+- name: Create root dir
+  file:
+    path: "/var/www/vhosts/{{ ansible_hostname }}"
+    state: directory
+
+- name: Create HTML file 
+  copy:
+    content: "<h1>Hello from {{ ansible_hostname }}</h1>"
+    dest: "/var/www/vhosts/{{ ansible_hostname }}/index.html"
+
+- name: Copy vhost config file
+  template:
+    src: vhost.conf.j2
+    dest: /etc/httpd/conf.d/vhost.conf
+  notify: Restart httpd

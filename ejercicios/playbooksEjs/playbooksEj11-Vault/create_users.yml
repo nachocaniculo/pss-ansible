@@ -1,0 +1,12 @@
+- name: Create user using encrypted vars
+  hosts: vagrant2
+  become: yes
+  vars_files:
+    - secret.yml
+
+  tasks:
+    - name: Create user from secret vars
+      ansible.builtin.user:
+        name: "{{ username }}"
+        password: "{{ password_hash }}"
+        state: present

@@ -1,0 +1,6 @@
+localhost ansible_connection=local
+[database_dev]
+vagrant1
+[database_prod]
+vagrant2
+

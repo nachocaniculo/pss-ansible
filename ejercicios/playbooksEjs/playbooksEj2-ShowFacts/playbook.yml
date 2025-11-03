@@ -1,0 +1,17 @@
+- name: Custom Variable
+  hosts: vagrant1  
+  tasks:
+    - name: Set custom variable
+      ansible.builtin.set_fact:
+        custom: "{{ ansible_facts['ansible_local']['custom']['general'] }}"
+    - name: Ensure latest version of package from custom variable is installed
+      yum:
+        name: "{{ custom.package }}"
+        state: latest
+      become: yes
+    - name: Ensure the service from custom variable is running and enabled
+      service:
+        name: "{{ custom.service }}"
+        state: started
+        enabled: yes
+      become: yes

@@ -1,0 +1,8 @@
+- name: Remove /home/vagrant/files from servers
+  hosts: servers
+
+  tasks:
+    - name: Borrar el directorio /home/vagrant/files
+      file:
+        path: /home/vagrant/files
+        state: absent

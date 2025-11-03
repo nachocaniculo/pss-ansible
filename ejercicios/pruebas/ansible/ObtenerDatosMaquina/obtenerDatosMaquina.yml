@@ -1,0 +1,10 @@
+- name: obtener datos de la máquina
+  hosts: all
+  become: yes
+  tasks:
+    - name: modelo disco duro
+      debug: var=ansible_devices.sda.model
+    - name: dirección IPv4 actual
+      debug: var=ansible_default_ipv4.address
+    - name: hostname corto
+      debug: var=ansible_hostname

@@ -1,0 +1,4 @@
+localhost ansible_connection=local
+[vagrants]
+vagrant1
+vagrant2

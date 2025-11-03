@@ -1,0 +1,242 @@
+2025-10-30T08:53:32.161175+00:00 INFO 'ansible_navigator.setup_logger' New ansible-navigator instance, logging initialized
+2025-10-30T08:53:32.161747+00:00 INFO 'ansible_navigator.setup_logger' New ansible-runner instance, logging initialized
+2025-10-30T08:53:32.161809+00:00 DEBUG 'ansible_navigator.main' Jinja2==3.1.6 
+2025-10-30T08:53:32.161839+00:00 DEBUG 'ansible_navigator.main' MarkupSafe==3.0.3 
+2025-10-30T08:53:32.161860+00:00 DEBUG 'ansible_navigator.main' Parsley==1.3 
+2025-10-30T08:53:32.161879+00:00 DEBUG 'ansible_navigator.main' PyYAML==5.4.1 
+2025-10-30T08:53:32.161896+00:00 DEBUG 'ansible_navigator.main' Pygments==2.19.2 
+2025-10-30T08:53:32.161913+00:00 DEBUG 'ansible_navigator.main' ansible-builder==3.1.1 
+2025-10-30T08:53:32.161930+00:00 DEBUG 'ansible_navigator.main' ansible-compat==24.10.0 
+2025-10-30T08:53:32.161949+00:00 DEBUG 'ansible_navigator.main' ansible-core==2.14.18 
+2025-10-30T08:53:32.161981+00:00 DEBUG 'ansible_navigator.main' ansible-lint==6.22.2 
+2025-10-30T08:53:32.162010+00:00 DEBUG 'ansible_navigator.main' ansible-navigator==24.2.0 
+2025-10-30T08:53:32.162030+00:00 DEBUG 'ansible_navigator.main' ansible-runner==2.4.2 
+2025-10-30T08:53:32.162047+00:00 DEBUG 'ansible_navigator.main' ansible==7.7.0 /usr/lib/python3.9/site-packages/ansible/__init__.py
+2025-10-30T08:53:32.162064+00:00 DEBUG 'ansible_navigator.main' attrs==25.4.0 /home/vagrant/.local/lib/python3.9/site-packages/attrs/__init__.py
+2025-10-30T08:53:32.162081+00:00 DEBUG 'ansible_navigator.main' bindep==2.13.0 /home/vagrant/.local/lib/python3.9/site-packages/bindep/__init__.py
+2025-10-30T08:53:32.162096+00:00 DEBUG 'ansible_navigator.main' black==25.9.0 /home/vagrant/.local/lib/python3.9/site-packages/black/__init__.cpython-39-x86_64-linux-gnu.so
+2025-10-30T08:53:32.162111+00:00 DEBUG 'ansible_navigator.main' bracex==2.6 /home/vagrant/.local/lib/python3.9/site-packages/bracex/__init__.py
+2025-10-30T08:53:32.162126+00:00 DEBUG 'ansible_navigator.main' cffi==1.14.5 /usr/lib64/python3.9/site-packages/cffi/__init__.py
+2025-10-30T08:53:32.162144+00:00 DEBUG 'ansible_navigator.main' click==8.1.8 /home/vagrant/.local/lib/python3.9/site-packages/click/__init__.py
+2025-10-30T08:53:32.162174+00:00 DEBUG 'ansible_navigator.main' cryptography==36.0.1 /usr/lib64/python3.9/site-packages/cryptography/__init__.py
+2025-10-30T08:53:32.162202+00:00 DEBUG 'ansible_navigator.main' dbus-python==1.2.18 
+2025-10-30T08:53:32.162220+00:00 DEBUG 'ansible_navigator.main' distro==1.9.0 /home/vagrant/.local/lib/python3.9/site-packages/distro/__init__.py
+2025-10-30T08:53:32.162236+00:00 DEBUG 'ansible_navigator.main' filelock==3.19.1 /home/vagrant/.local/lib/python3.9/site-packages/filelock/__init__.py
+2025-10-30T08:53:32.162251+00:00 DEBUG 'ansible_navigator.main' importlib-metadata==6.2.1 
+2025-10-30T08:53:32.162266+00:00 DEBUG 'ansible_navigator.main' jsonschema-specifications==2025.9.1 
+2025-10-30T08:53:32.162281+00:00 DEBUG 'ansible_navigator.main' jsonschema==4.25.1 /home/vagrant/.local/lib/python3.9/site-packages/jsonschema/__init__.py
+2025-10-30T08:53:32.162296+00:00 DEBUG 'ansible_navigator.main' lockfile==0.12.2 /home/vagrant/.local/lib/python3.9/site-packages/lockfile/__init__.py
+2025-10-30T08:53:32.162310+00:00 DEBUG 'ansible_navigator.main' markdown-it-py==3.0.0 
+2025-10-30T08:53:32.162324+00:00 DEBUG 'ansible_navigator.main' mdurl==0.1.2 /home/vagrant/.local/lib/python3.9/site-packages/mdurl/__init__.py
+2025-10-30T08:53:32.162338+00:00 DEBUG 'ansible_navigator.main' mypy_extensions==1.1.0 /home/vagrant/.local/lib/python3.9/site-packages/mypy_extensions.py
+2025-10-30T08:53:32.162495+00:00 DEBUG 'ansible_navigator.main' onigurumacffi==1.4.1 /home/vagrant/.local/lib/python3.9/site-packages/onigurumacffi.py
+2025-10-30T08:53:32.162552+00:00 DEBUG 'ansible_navigator.main' packaging==25.0 /home/vagrant/.local/lib/python3.9/site-packages/packaging/__init__.py
+2025-10-30T08:53:32.162589+00:00 DEBUG 'ansible_navigator.main' pathspec==0.12.1 /home/vagrant/.local/lib/python3.9/site-packages/pathspec/__init__.py
+2025-10-30T08:53:32.162619+00:00 DEBUG 'ansible_navigator.main' pbr==7.0.1 /home/vagrant/.local/lib/python3.9/site-packages/pbr/__init__.py
+2025-10-30T08:53:32.162647+00:00 DEBUG 'ansible_navigator.main' perf==0.1 /usr/lib64/python3.9/site-packages/perf.cpython-39-x86_64-linux-gnu.so
+2025-10-30T08:53:32.162667+00:00 DEBUG 'ansible_navigator.main' pexpect==4.9.0 /home/vagrant/.local/lib/python3.9/site-packages/pexpect/__init__.py
+2025-10-30T08:53:32.162684+00:00 DEBUG 'ansible_navigator.main' pip==21.3.1 /usr/lib/python3.9/site-packages/pip/__init__.py
+2025-10-30T08:53:32.162700+00:00 DEBUG 'ansible_navigator.main' platformdirs==4.4.0 /home/vagrant/.local/lib/python3.9/site-packages/platformdirs/__init__.py
+2025-10-30T08:53:32.162716+00:00 DEBUG 'ansible_navigator.main' ply==3.11 /usr/lib/python3.9/site-packages/ply/__init__.py
+2025-10-30T08:53:32.162732+00:00 DEBUG 'ansible_navigator.main' ptyprocess==0.7.0 /home/vagrant/.local/lib/python3.9/site-packages/ptyprocess/__init__.py
+2025-10-30T08:53:32.162749+00:00 DEBUG 'ansible_navigator.main' pycparser==2.20 /usr/lib/python3.9/site-packages/pycparser/__init__.py
+2025-10-30T08:53:32.162765+00:00 DEBUG 'ansible_navigator.main' pyparsing==2.4.7 /usr/lib/python3.9/site-packages/pyparsing.py
+2025-10-30T08:53:32.162781+00:00 DEBUG 'ansible_navigator.main' python-daemon==3.1.2 
+2025-10-30T08:53:32.162796+00:00 DEBUG 'ansible_navigator.main' python-dateutil==2.8.1 
+2025-10-30T08:53:32.162811+00:00 DEBUG 'ansible_navigator.main' python-linux-procfs==0.7.3 
+2025-10-30T08:53:32.162827+00:00 DEBUG 'ansible_navigator.main' pytokens==0.2.0 /home/vagrant/.local/lib/python3.9/site-packages/pytokens/__init__.py
+2025-10-30T08:53:32.162842+00:00 DEBUG 'ansible_navigator.main' pyudev==0.22.0 /usr/lib/python3.9/site-packages/pyudev/__init__.py
+2025-10-30T08:53:32.162856+00:00 DEBUG 'ansible_navigator.main' referencing==0.36.2 /home/vagrant/.local/lib/python3.9/site-packages/referencing/__init__.py
+2025-10-30T08:53:32.162871+00:00 DEBUG 'ansible_navigator.main' resolvelib==0.5.4 /usr/lib/python3.9/site-packages/resolvelib/__init__.py
+2025-10-30T08:53:32.162885+00:00 DEBUG 'ansible_navigator.main' rich==14.2.0 /home/vagrant/.local/lib/python3.9/site-packages/rich/__init__.py
+2025-10-30T08:53:32.162907+00:00 DEBUG 'ansible_navigator.main' rpds-py==0.27.1 
+2025-10-30T08:53:32.162941+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml.clib==0.2.14 
+2025-10-30T08:53:32.163002+00:00 DEBUG 'ansible_navigator.main' ruamel.yaml==0.18.16 /home/vagrant/.local/lib/python3.9/site-packages/ruamel/yaml/__init__.py
+2025-10-30T08:53:32.163040+00:00 DEBUG 'ansible_navigator.main' selinux==3.6rc1 /usr/lib64/python3.9/site-packages/selinux/__init__.py
+2025-10-30T08:53:32.163067+00:00 DEBUG 'ansible_navigator.main' setuptools==53.0.0 /usr/lib/python3.9/site-packages/setuptools/__init__.py
+2025-10-30T08:53:32.163087+00:00 DEBUG 'ansible_navigator.main' six==1.15.0 /usr/lib/python3.9/site-packages/six.py
+2025-10-30T08:53:32.163108+00:00 DEBUG 'ansible_navigator.main' subprocess-tee==0.4.2 
+2025-10-30T08:53:32.163134+00:00 DEBUG 'ansible_navigator.main' tomli==2.3.0 /home/vagrant/.local/lib/python3.9/site-packages/tomli/__init__.py
+2025-10-30T08:53:32.163157+00:00 DEBUG 'ansible_navigator.main' typing_extensions==4.15.0 /home/vagrant/.local/lib/python3.9/site-packages/typing_extensions.py
+2025-10-30T08:53:32.163177+00:00 DEBUG 'ansible_navigator.main' tzdata==2025.2 /home/vagrant/.local/lib/python3.9/site-packages/tzdata/__init__.py
+2025-10-30T08:53:32.163195+00:00 DEBUG 'ansible_navigator.main' wcmatch==10.1 /home/vagrant/.local/lib/python3.9/site-packages/wcmatch/__init__.py
+2025-10-30T08:53:32.163211+00:00 DEBUG 'ansible_navigator.main' yamllint==1.37.1 /home/vagrant/.local/lib/python3.9/site-packages/yamllint/__init__.py
+2025-10-30T08:53:32.163230+00:00 DEBUG 'ansible_navigator.main' zipp==3.23.0 /home/vagrant/.local/lib/python3.9/site-packages/zipp/__init__.py
+2025-10-30T08:53:32.163259+00:00 DEBUG 'ansible_navigator.main' Default collection_doc_cache_path set to: /home/vagrant/.cache/ansible-navigator/collection_doc_cache.db
+2025-10-30T08:53:32.163291+00:00 DEBUG 'ansible_navigator.main' EDITOR environment variable not set
+2025-10-30T08:53:32.163318+00:00 DEBUG 'ansible_navigator.main' Default editor_command set to: vi +{line_number} {filename}
+2025-10-30T08:53:32.163337+00:00 DEBUG 'ansible_navigator.main' No config file set by ANSIBLE_NAVIGATOR_CONFIG
+2025-10-30T08:53:32.163356+00:00 DEBUG 'ansible_navigator.main' Looking in /home/vagrant
+2025-10-30T08:53:32.163564+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/vagrant/.ansible-navigator.yml', '/home/vagrant/.ansible-navigator.yaml' and '/home/vagrant/.ansible-navigator.json'
+2025-10-30T08:53:32.163609+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-10-30T08:53:32.163643+00:00 DEBUG 'ansible_navigator.main' Looking in /home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault
+2025-10-30T08:53:32.163678+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/ansible-navigator.yml', '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/ansible-navigator.yaml' and '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/ansible-navigator.json'
+2025-10-30T08:53:32.163836+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-10-30T08:53:32.163889+00:00 DEBUG 'ansible_navigator.main' All found 0: 
+2025-10-30T08:53:32.164031+00:00 DEBUG 'ansible_navigator.main' Using: None
+2025-10-30T08:53:32.164064+00:00 DEBUG 'ansible_navigator.main' No valid settings file found, using all default values for settings.
+2025-10-30T08:53:32.164092+00:00 DEBUG 'ansible_navigator.main' Command provided: 'run create_users.yml --vault-password-file vault-pass'
+2025-10-30T08:53:32.164118+00:00 DEBUG 'ansible_navigator.main' EE support enabled: using current working directory for 'ansible.cfg'
+2025-10-30T08:53:32.164143+00:00 INFO 'ansible_navigator.main' EE support enabled: found 'ansible.cfg' in current working directory.
+2025-10-30T08:53:32.164168+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_artifact_dir. (changed=False)
+2025-10-30T08:53:32.164196+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_rotate_artifacts_count. (changed=False)
+2025-10-30T08:53:32.164220+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_timeout. (changed=False)
+2025-10-30T08:53:32.164244+00:00 DEBUG 'ansible_navigator.main' Completed post processing for cmdline. (changed=False)
+2025-10-30T08:53:32.164268+00:00 DEBUG 'ansible_navigator.main' Completed post processing for collection_doc_cache_path. (changed=False)
+2025-10-30T08:53:32.164290+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_engine. (changed=False)
+2025-10-30T08:53:32.164311+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_options. (changed=False)
+2025-10-30T08:53:32.164332+00:00 DEBUG 'ansible_navigator.main' Completed post processing for display_color. (changed=False)
+2025-10-30T08:53:32.164404+00:00 DEBUG 'ansible_navigator.main' Completed post processing for enable_prompts. (changed=False)
+2025-10-30T08:53:32.164438+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment. (changed=False)
+2025-10-30T08:53:32.164468+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_image. (changed=False)
+2025-10-30T08:53:32.164491+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_builder. (changed=False)
+2025-10-30T08:53:32.164517+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_config. (changed=False)
+2025-10-30T08:53:32.164656+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_doc. (changed=False)
+2025-10-30T08:53:32.164682+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_inventory. (changed=False)
+2025-10-30T08:53:32.164703+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_playbook. (changed=False)
+2025-10-30T08:53:32.164720+00:00 DEBUG 'ansible_navigator.main' Completed post processing for images_details. (changed=False)
+2025-10-30T08:53:32.164738+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory. (changed=True)
+2025-10-30T08:53:32.164767+00:00 DEBUG 'ansible_navigator.main'  before: 'Not set'
+2025-10-30T08:53:32.164796+00:00 DEBUG 'ansible_navigator.main'  after: '['/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/hosts']'
+2025-10-30T08:53:32.164817+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory_column. (changed=False)
+2025-10-30T08:53:32.164834+00:00 DEBUG 'ansible_navigator.main' Completed post processing for log_file. (changed=False)
+2025-10-30T08:53:32.164851+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pass_environment_variable. (changed=False)
+2025-10-30T08:53:32.164866+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook. (changed=True)
+2025-10-30T08:53:32.164882+00:00 DEBUG 'ansible_navigator.main'  before: 'create_users.yml'
+2025-10-30T08:53:32.164897+00:00 DEBUG 'ansible_navigator.main'  after: '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/create_users.yml'
+2025-10-30T08:53:32.164913+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_replay. (changed=False)
+2025-10-30T08:53:32.164927+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_save_as. (changed=False)
+2025-10-30T08:53:32.164942+00:00 DEBUG 'ansible_navigator.main' Completed post processing for plugin_name. (changed=False)
+2025-10-30T08:53:32.164958+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pull_arguments. (changed=False)
+2025-10-30T08:53:32.164989+00:00 DEBUG 'ansible_navigator.main' Completed post processing for set_environment_variable. (changed=False)
+2025-10-30T08:53:32.165022+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_effective. (changed=False)
+2025-10-30T08:53:32.165050+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sample. (changed=False)
+2025-10-30T08:53:32.165079+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_schema. (changed=False)
+2025-10-30T08:53:32.165111+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sources. (changed=False)
+2025-10-30T08:53:32.165140+00:00 DEBUG 'ansible_navigator.main' Completed post processing for time_zone. (changed=False)
+2025-10-30T08:53:32.165171+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_volume_mounts. (changed=False)
+2025-10-30T08:53:32.165200+00:00 DEBUG 'ansible_navigator.main' Completed post processing for mode. (changed=False)
+2025-10-30T08:53:32.165316+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_enable. (changed=False)
+2025-10-30T08:53:32.165648+00:00 WARNING 'ansible_navigator.main' Configuration errors encountered, rolling back to previous configuration.
+2025-10-30T08:53:32.165681+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.165759+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.165808+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.165844+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_write_job_events = 'False' (bool/Defaults)
+2025-10-30T08:53:32.165879+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: app = 'run' (str/Command line)
+2025-10-30T08:53:32.165916+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: cmdline = '['--vault-password-file', 'vault-pass']' (list/Command line)
+2025-10-30T08:53:32.165954+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: collection_doc_cache_path = '/home/vagrant/.cache/ansible-navigator/collection_doc_cache.db' (str/Defaults)
+2025-10-30T08:53:32.165990+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: config = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166027+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_engine = 'auto' (str/Defaults)
+2025-10-30T08:53:32.166080+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_options = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166121+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: display_color = 'True' (bool/Defaults)
+2025-10-30T08:53:32.166157+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_command = 'vi +{line_number} {filename}' (str/Defaults)
+2025-10-30T08:53:32.166191+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_console = 'True' (bool/Defaults)
+2025-10-30T08:53:32.166223+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: enable_prompts = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166260+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_command = '/bin/bash' (str/Defaults)
+2025-10-30T08:53:32.166301+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_shell = 'True' (bool/Defaults)
+2025-10-30T08:53:32.166348+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment = 'True' (bool/Defaults)
+2025-10-30T08:53:32.166386+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_image = 'ghcr.io/ansible/creator-ee:v0.22.0' (str/Defaults)
+2025-10-30T08:53:32.166415+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166447+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: format = 'yaml' (str/Defaults)
+2025-10-30T08:53:32.166479+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_builder = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166509+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_config = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166541+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_doc = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166571+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_inventory = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166602+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_playbook = 'False' (bool/Defaults)
+2025-10-30T08:53:32.166678+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: images_details = '['everything']' (list/Defaults)
+2025-10-30T08:53:32.166711+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory = '['/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/hosts']' (list/Ansible configuration file)
+2025-10-30T08:53:32.166742+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166777+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lint_config = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166810+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lintables = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.166837+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_append = 'True' (bool/Defaults)
+2025-10-30T08:53:32.166868+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_file = '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/ansible-navigator.log' (str/Defaults)
+2025-10-30T08:53:32.166927+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_level = 'warning' (str/Defaults)
+2025-10-30T08:53:32.167229+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: mode = 'interactive' (str/Defaults)
+2025-10-30T08:53:32.167283+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: osc4 = 'True' (bool/Defaults)
+2025-10-30T08:53:32.167339+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.167366+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook = '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/create_users.yml' (str/Command line)
+2025-10-30T08:53:32.167392+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_enable = 'True' (bool/Defaults)
+2025-10-30T08:53:32.167416+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.167452+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_save_as = '{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json' (str/Defaults)
+2025-10-30T08:53:32.167481+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.167504+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_type = 'module' (str/Defaults)
+2025-10-30T08:53:32.167527+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.167549+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_policy = 'tag' (str/Defaults)
+2025-10-30T08:53:32.167571+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.167593+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_effective = 'False' (bool/Defaults)
+2025-10-30T08:53:32.167615+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sample = 'False' (bool/Defaults)
+2025-10-30T08:53:32.167637+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_schema = 'json' (str/Defaults)
+2025-10-30T08:53:32.167659+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sources = 'False' (bool/Defaults)
+2025-10-30T08:53:32.167681+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: time_zone = 'UTC' (str/Defaults)
+2025-10-30T08:53:32.167702+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: workdir = '/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault' (str/Defaults)
+2025-10-30T08:53:32.168055+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168103+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168131+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168313+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_write_job_events = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168346+00:00 DEBUG 'ansible_navigator.main' After rollback: app = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168373+00:00 DEBUG 'ansible_navigator.main' After rollback: cmdline = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168402+00:00 DEBUG 'ansible_navigator.main' After rollback: collection_doc_cache_path = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168439+00:00 DEBUG 'ansible_navigator.main' After rollback: config = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168482+00:00 DEBUG 'ansible_navigator.main' After rollback: container_engine = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168519+00:00 DEBUG 'ansible_navigator.main' After rollback: container_options = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168544+00:00 DEBUG 'ansible_navigator.main' After rollback: display_color = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168566+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_command = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168586+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_console = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168606+00:00 DEBUG 'ansible_navigator.main' After rollback: enable_prompts = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168627+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_command = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168651+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_shell = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168678+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168705+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_image = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168730+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168765+00:00 DEBUG 'ansible_navigator.main' After rollback: format = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168794+00:00 DEBUG 'ansible_navigator.main' After rollback: help_builder = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168822+00:00 DEBUG 'ansible_navigator.main' After rollback: help_config = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168847+00:00 DEBUG 'ansible_navigator.main' After rollback: help_doc = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168874+00:00 DEBUG 'ansible_navigator.main' After rollback: help_inventory = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168899+00:00 DEBUG 'ansible_navigator.main' After rollback: help_playbook = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168922+00:00 DEBUG 'ansible_navigator.main' After rollback: images_details = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168945+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168970+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.168995+00:00 DEBUG 'ansible_navigator.main' After rollback: lint_config = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169023+00:00 DEBUG 'ansible_navigator.main' After rollback: lintables = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169048+00:00 DEBUG 'ansible_navigator.main' After rollback: log_append = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169072+00:00 DEBUG 'ansible_navigator.main' After rollback: log_file = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169097+00:00 DEBUG 'ansible_navigator.main' After rollback: log_level = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169122+00:00 DEBUG 'ansible_navigator.main' After rollback: mode = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169148+00:00 DEBUG 'ansible_navigator.main' After rollback: osc4 = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169175+00:00 DEBUG 'ansible_navigator.main' After rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169200+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169226+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_enable = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169251+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169277+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_save_as = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169302+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169326+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_type = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169351+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169377+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_policy = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169404+00:00 DEBUG 'ansible_navigator.main' After rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169433+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_effective = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169463+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sample = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169493+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_schema = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.169524+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sources = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.171288+00:00 DEBUG 'ansible_navigator.main' After rollback: time_zone = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.171354+00:00 DEBUG 'ansible_navigator.main' After rollback: workdir = 'Not set' (Constants/Not set)
+2025-10-30T08:53:32.171392+00:00 DEBUG 'ansible_navigator.main' Configuration rollback complete.
+2025-10-30T08:53:32.171426+00:00 DEBUG 'ansible_navigator.main' Collection doc cache not mounted
+2025-10-30T08:53:32.171464+00:00 WARNING 'ansible_navigator.main' Issues were found while applying the settings.
+2025-10-30T08:53:32.171499+00:00 INFO 'ansible_navigator.main' Command provided: 'run create_users.yml --vault-password-file vault-pass'
+2025-10-30T08:53:32.171535+00:00 ERROR 'ansible_navigator.main' No container engine could be found: 'auto', set by 'Defaults'
+2025-10-30T08:53:32.171556+00:00 INFO 'ansible_navigator.main' Try installing 'podman' or 'docker'
+2025-10-30T08:53:32.171574+00:00 INFO 'ansible_navigator.main' Configuration failed, using default log file location. (/home/vagrant/ejercicios/playbooksEjs/playbooksEj11-Vault/ansible-navigator.log) Log level set to debug
+2025-10-30T08:53:32.171593+00:00 INFO 'ansible_navigator.main' Review the hints and log file to see what went wrong.
+2025-10-30T08:56:45.694417+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2025-10-30T08:56:45.694815+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: []
+
+2025-10-30T08:56:45.694849+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: Error: ghcr.io/ansible/creator-ee:v0.22.0: image not known
+
+2025-10-30T09:01:33.206933+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2025-10-30T09:01:33.207453+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: []
+
+2025-10-30T09:01:33.207494+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: time="2025-10-30T09:01:33Z" level=error msg="Refreshing container 2a243efe99b20a6a36e827f819489569ba4b44781cf9267a38ec180e384d0ba1: acquiring lock 0 for container 2a243efe99b20a6a36e827f819489569ba4b44781cf9267a38ec180e384d0ba1: file exists"
+Error: ghcr.io/ansible/creator-ee:v0.22.0: image not known
+time="2025-10-30T09:01:33Z" level=warning msg="Found incomplete layer \"0a5d5b182c28e0e033a2e7dd4404eba937442f923a423f63501b96f0d246187c\", deleting it"
+

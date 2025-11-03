@@ -1,0 +1,34 @@
+- name: Forced Execution
+  become: yes
+  hosts: vagrant1
+  vars:
+    paquete1: nmap-ncat
+    paquete2: htop
+    msj: yo siempre me ejecuto
+
+  tasks:
+    - name: Run date command
+      ansible.builtin.command: date
+      register: command_result
+      changed_when: false
+
+    - name: Show date command output
+      ansible.builtin.debug:
+        msg: "{{ command_result.stdout }}"
+
+    - block:
+        - name: Install "{{ paquete1 }}"
+          ansible.builtin.yum:
+            name: "{{ paquete1 }}"
+            state: present
+
+      rescue:
+        - name: Install "{{ paquete2 }}" if "{{ paquete1 }}" fails
+          ansible.builtin.yum:
+            name: "{{ paquete2 }}"
+            state: present
+
+      always:
+        - name: Show message always
+          ansible.builtin.debug:
+            msg: "{{ msj }}"

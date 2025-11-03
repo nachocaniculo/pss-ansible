@@ -1,0 +1,28 @@
+---
+- name: Configure web server
+  hosts: vagrant1
+  become: true
+  tasks:
+    - name: Include environment setup
+      import_tasks: tasks/environment.yml
+      vars:
+        package: httpd
+        service: httpd
+
+    - name: Include firewall setup
+      import_tasks: tasks/firewall.yml
+      vars:
+        firewall_pkg: firewalld
+        firewall_svc: firewalld
+        rule:
+          - http
+          - https
+
+    - name: Include placeholder setup
+      import_tasks: tasks/placeholder.yml
+      vars:
+        file: /var/www/html/index.html
+
+- import_playbook: plays/test.yml
+  vars:
+    url: http://localhost

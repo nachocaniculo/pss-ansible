@@ -1,0 +1,17 @@
+- hosts: localhost
+  vars:
+    name: "Martin Dubois"
+    role: "developer"
+    enterprise: "ACME, Inc company"
+    CV:
+      skills: {Perl: "Elite",Python: "Elite",Pascal: "Lame"}
+    fruits:
+      - "apple"
+      - "orange"
+      - "strawberry"
+      - "mango"
+    home: {name: "Melvin Porter",street: "P.O. Box 132 1599 Curabitur Rd.",city: "Bandera South Dakota 45149",number: "(959) 119-8364"}
+  tasks:
+    - name: print text
+      debug:
+        msg: "{{ name }} works a {{ role }} for {{ enterprise }}. In his CV he states his Perl and Python skills are '{{ CV.skills.Perl }}' while his Pascal ones are not so good ('{{ CV.skills.Pascal }}').\nHis favourites fruits are: {{ fruits[0] }}, {{ fruits [1] }}, {{ fruits[2] }} and {{ fruits[3] }}\nHe lives in:\n{{ home.name }}\n{{ home.street }}\n{{ home.city }}\n{{ home.number }}"

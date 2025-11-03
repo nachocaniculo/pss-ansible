@@ -1,0 +1,849 @@
+Jan  1 03:10:09 centos9s passwd[49174]: pam_unix(passwd:chauthtok): password changed for root
+Jan  1 03:10:09 centos9s sudo[49228]:    root : PWD=/root ; USER=root ; COMMAND=/sbin/shutdown -P now
+Jan  1 03:10:09 centos9s sudo[49228]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+Jan  1 03:10:09 centos9s sudo[49228]: pam_unix(sudo:session): session closed for user root
+Jan  1 03:10:09 centos9s sshd[778]: pam_unix(sshd:session): session closed for user root
+Oct 27 09:28:59 centos9s polkitd[880]: Loading rules from directory /etc/polkit-1/rules.d
+Oct 27 09:28:59 centos9s polkitd[880]: Loading rules from directory /usr/share/polkit-1/rules.d
+Oct 27 09:28:59 centos9s polkitd[880]: Finished loading, compiling and executing 2 rules
+Oct 27 09:28:59 centos9s polkitd[880]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Oct 27 09:29:00 centos9s sshd[1015]: Server listening on 0.0.0.0 port 22.
+Oct 27 09:29:00 centos9s sshd[1015]: Server listening on :: port 22.
+Oct 27 09:29:00 centos9s sshd[1016]: Accepted publickey for vagrant from 10.0.2.2 port 65118 ssh2: RSA SHA256:1M4RzhMyWuFS/86uPY/ce2prh/dVTHW7iD2RhpquOZA
+Oct 27 09:29:01 centos9s systemd[1020]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:29:01 centos9s sshd[1016]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:29:03 centos9s sudo[1620]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:03 centos9s sudo[1620]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:03 centos9s sudo[1620]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:05 centos9s sshd[1016]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:29:05 centos9s sshd[2046]: Accepted publickey for vagrant from 10.0.2.2 port 65119 ssh2: ED25519 SHA256:abMm2OBJnDvlz0vdHF/VCeUDISVyT7CEUP9m4oMn8n4
+Oct 27 09:29:05 centos9s sshd[2046]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:29:07 centos9s sudo[2459]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:07 centos9s sudo[2459]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:07 centos9s sudo[2459]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:07 centos9s sudo[2512]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:07 centos9s sudo[2512]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:07 centos9s sudo[2512]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:07 centos9s sudo[2565]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:07 centos9s sudo[2565]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:07 centos9s sudo[2565]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:08 centos9s sudo[2848]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:08 centos9s sudo[2848]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:09 centos9s sudo[2848]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:10 centos9s sudo[3211]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:10 centos9s sudo[3211]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:10 centos9s sudo[3211]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:10 centos9s sudo[3261]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:10 centos9s sudo[3261]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:10 centos9s sudo[3261]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:10 centos9s sudo[3315]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:10 centos9s sudo[3315]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:10 centos9s sudo[3315]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:10 centos9s sudo[3365]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:10 centos9s sudo[3365]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:10 centos9s sudo[3365]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:11 centos9s sudo[3731]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:11 centos9s sudo[3731]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:11 centos9s sudo[3731]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:12 centos9s sudo[3860]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:12 centos9s sudo[3860]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:12 centos9s sudo[3860]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:29:12 centos9s sudo[3910]: vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/bin/bash -l
+Oct 27 09:29:12 centos9s sudo[3910]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Oct 27 09:29:12 centos9s sudo[3910]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:30:27 centos9s sshd[1652]: Connection reset by 10.0.2.2 port 65100 [preauth]
+Oct 27 09:30:27 centos9s sshd[2046]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:34:37 centos9s sshd[3950]: Accepted publickey for vagrant from 10.0.2.2 port 52077 ssh2: ED25519 SHA256:abMm2OBJnDvlz0vdHF/VCeUDISVyT7CEUP9m4oMn8n4
+Oct 27 09:34:37 centos9s systemd[3954]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:34:37 centos9s sshd[3950]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:34:58 centos9s sshd[3963]: Received disconnect from 10.0.2.2 port 52077:11: disconnected by user
+Oct 27 09:34:58 centos9s sshd[3963]: Disconnected from user vagrant 10.0.2.2 port 52077
+Oct 27 09:34:58 centos9s sshd[3950]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:35:17 centos9s sshd[4000]: Accepted publickey for vagrant from 192.168.10.10 port 52674 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:35:17 centos9s systemd[4004]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:35:17 centos9s sshd[4000]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:35:23 centos9s sshd[4013]: Received disconnect from 192.168.10.10 port 52674:11: disconnected by user
+Oct 27 09:35:23 centos9s sshd[4013]: Disconnected from user vagrant 192.168.10.10 port 52674
+Oct 27 09:35:23 centos9s sshd[4000]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:36:14 centos9s sshd[4039]: Accepted publickey for vagrant from 192.168.10.10 port 53034 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:36:14 centos9s systemd[4043]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:36:14 centos9s sshd[4039]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:36:16 centos9s sshd[4052]: Received disconnect from 192.168.10.10 port 53034:11: disconnected by user
+Oct 27 09:36:16 centos9s sshd[4052]: Disconnected from user vagrant 192.168.10.10 port 53034
+Oct 27 09:36:16 centos9s sshd[4039]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:38:26 centos9s sshd[4078]: Accepted publickey for vagrant from 192.168.10.10 port 33962 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:38:27 centos9s systemd[4082]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:38:27 centos9s sshd[4078]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:38:27 centos9s sudo[4217]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jawioibeorrixbwmgqxpjghqfsurjwfs ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761557907.2494032-8582-272447648622419/AnsiballZ_setup.py
+Oct 27 09:38:27 centos9s sudo[4217]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:38:28 centos9s sudo[4217]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:38:29 centos9s sudo[4361]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-cybvwtksylqunawchouarjcllmtwkrma ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761557908.89571-8610-58008090328633/AnsiballZ_lineinfile.py
+Oct 27 09:38:29 centos9s sudo[4361]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:38:29 centos9s sudo[4361]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:38:29 centos9s sudo[4471]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-rnhywojvalwzubcqscqecpslnsrhefuw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761557909.600987-8628-88693900169544/AnsiballZ_lineinfile.py
+Oct 27 09:38:29 centos9s sudo[4471]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:38:30 centos9s sudo[4471]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:39:30 centos9s sshd[4091]: Received disconnect from 192.168.10.10 port 33962:11: disconnected by user
+Oct 27 09:39:30 centos9s sshd[4091]: Disconnected from user vagrant 192.168.10.10 port 33962
+Oct 27 09:39:30 centos9s sshd[4078]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:41:27 centos9s sshd[4494]: Accepted publickey for vagrant from 192.168.10.10 port 38916 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:41:27 centos9s systemd[4498]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:41:27 centos9s sshd[4494]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:41:29 centos9s sudo[4774]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bywxpsicknelwsmlslizcwrbxnahvkey ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761558089.311685-8722-249574441022812/AnsiballZ_dnf.py
+Oct 27 09:41:29 centos9s sudo[4774]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:43:10 centos9s groupadd[5042]: group added to /etc/group: name=rtkit, GID=172
+Oct 27 09:43:10 centos9s groupadd[5042]: group added to /etc/gshadow: name=rtkit
+Oct 27 09:43:10 centos9s groupadd[5042]: new group: name=rtkit, GID=172
+Oct 27 09:43:10 centos9s useradd[5050]: new user: name=rtkit, UID=172, GID=172, home=/, shell=/sbin/nologin, from=none
+Oct 27 09:43:10 centos9s groupadd[5063]: group added to /etc/group: name=pipewire, GID=989
+Oct 27 09:43:10 centos9s groupadd[5063]: group added to /etc/gshadow: name=pipewire
+Oct 27 09:43:10 centos9s groupadd[5063]: new group: name=pipewire, GID=989
+Oct 27 09:43:10 centos9s useradd[5070]: new user: name=pipewire, UID=990, GID=989, home=/run/pipewire, shell=/usr/sbin/nologin, from=none
+Oct 27 09:43:22 centos9s groupadd[5097]: group added to /etc/group: name=geoclue, GID=988
+Oct 27 09:43:22 centos9s groupadd[5097]: group added to /etc/gshadow: name=geoclue
+Oct 27 09:43:22 centos9s groupadd[5097]: new group: name=geoclue, GID=988
+Oct 27 09:43:22 centos9s useradd[5104]: new user: name=geoclue, UID=989, GID=988, home=/var/lib/geoclue, shell=/sbin/nologin, from=none
+Oct 27 09:43:22 centos9s polkitd[880]: Reloading rules
+Oct 27 09:43:23 centos9s polkitd[880]: Collecting garbage unconditionally...
+Oct 27 09:43:23 centos9s polkitd[880]: Loading rules from directory /etc/polkit-1/rules.d
+Oct 27 09:43:23 centos9s polkitd[880]: Loading rules from directory /usr/share/polkit-1/rules.d
+Oct 27 09:43:23 centos9s polkitd[880]: Finished loading, compiling and executing 3 rules
+Oct 27 09:43:23 centos9s polkitd[880]: Reloading rules
+Oct 27 09:43:23 centos9s polkitd[880]: Collecting garbage unconditionally...
+Oct 27 09:43:23 centos9s polkitd[880]: Loading rules from directory /etc/polkit-1/rules.d
+Oct 27 09:43:23 centos9s polkitd[880]: Loading rules from directory /usr/share/polkit-1/rules.d
+Oct 27 09:43:23 centos9s polkitd[880]: Finished loading, compiling and executing 3 rules
+Oct 27 09:43:25 centos9s sshd[1015]: Received signal 15; terminating.
+Oct 27 09:43:25 centos9s sshd[5148]: Server listening on 0.0.0.0 port 22.
+Oct 27 09:43:25 centos9s sshd[5148]: Server listening on :: port 22.
+Oct 27 09:43:38 centos9s sudo[4774]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:44:52 centos9s sshd[4508]: Received disconnect from 192.168.10.10 port 38916:11: disconnected by user
+Oct 27 09:44:52 centos9s sshd[4508]: Disconnected from user vagrant 192.168.10.10 port 38916
+Oct 27 09:44:52 centos9s sshd[4494]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:45:01 centos9s sshd[9368]: Accepted publickey for vagrant from 192.168.10.10 port 58602 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:45:01 centos9s sshd[9368]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:45:03 centos9s sudo[9637]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zuzpzimimkglrxarhxwxufalryrrniso ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761558303.2953126-8809-18693243224991/AnsiballZ_dnf.py
+Oct 27 09:45:03 centos9s sudo[9637]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:45:05 centos9s sudo[9637]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:45:13 centos9s sshd[10039]: Accepted publickey for vagrant from 192.168.10.10 port 47498 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:45:13 centos9s sshd[10039]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:46:07 centos9s sshd[9371]: Received disconnect from 192.168.10.10 port 58602:11: disconnected by user
+Oct 27 09:46:07 centos9s sshd[9371]: Disconnected from user vagrant 192.168.10.10 port 58602
+Oct 27 09:46:07 centos9s sshd[9368]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:46:46 centos9s sudo[10071]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/systemctl stop firewalld
+Oct 27 09:46:46 centos9s sudo[10071]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:46:48 centos9s sudo[10071]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:46:49 centos9s sshd[10042]: Received disconnect from 192.168.10.10 port 47498:11: disconnected by user
+Oct 27 09:46:49 centos9s sshd[10042]: Disconnected from user vagrant 192.168.10.10 port 47498
+Oct 27 09:46:49 centos9s sshd[10039]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 09:46:51 centos9s sshd[10075]: Accepted publickey for vagrant from 192.168.10.10 port 49062 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 09:46:51 centos9s sshd[10075]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 09:46:53 centos9s sudo[10344]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tmywqlslzfwyyahrrhicammfnxtcdptp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761558412.7850227-8890-257274452467674/AnsiballZ_dnf.py
+Oct 27 09:46:53 centos9s sudo[10344]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 09:46:55 centos9s sudo[10344]: pam_unix(sudo:session): session closed for user root
+Oct 27 09:48:00 centos9s sshd[10078]: Received disconnect from 192.168.10.10 port 49062:11: disconnected by user
+Oct 27 09:48:00 centos9s sshd[10078]: Disconnected from user vagrant 192.168.10.10 port 49062
+Oct 27 09:48:00 centos9s sshd[10075]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:05:12 centos9s sshd[10905]: Accepted publickey for vagrant from 192.168.10.10 port 39504 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:05:12 centos9s systemd[10909]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:05:12 centos9s sshd[10905]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:05:55 centos9s sshd[10918]: Received disconnect from 192.168.10.10 port 39504:11: disconnected by user
+Oct 27 10:05:55 centos9s sshd[10918]: Disconnected from user vagrant 192.168.10.10 port 39504
+Oct 27 10:05:55 centos9s sshd[10905]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:10:24 centos9s sshd[10951]: Accepted publickey for vagrant from 192.168.10.10 port 35028 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:10:24 centos9s systemd[10955]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:10:24 centos9s sshd[10951]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:10:42 centos9s sudo[11374]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-hokjwemjzvbrvexptppibmdsigbkakvx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559841.8147352-9254-54093796756678/AnsiballZ_setup.py
+Oct 27 10:10:42 centos9s sudo[11374]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:10:43 centos9s sudo[11374]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:10:43 centos9s sudo[11518]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zxlsrdpjpnwnnbopwwmzgqbpyhfneesw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559843.2871935-9265-191788551630346/AnsiballZ_dnf.py
+Oct 27 10:10:43 centos9s sudo[11518]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:10:46 centos9s groupadd[11537]: group added to /etc/group: name=nginx, GID=987
+Oct 27 10:10:46 centos9s groupadd[11537]: group added to /etc/gshadow: name=nginx
+Oct 27 10:10:46 centos9s groupadd[11537]: new group: name=nginx, GID=987
+Oct 27 10:10:46 centos9s useradd[11545]: new user: name=nginx, UID=988, GID=987, home=/var/lib/nginx, shell=/sbin/nologin, from=none
+Oct 27 10:10:46 centos9s groupadd[11554]: group added to /etc/group: name=apache, GID=48
+Oct 27 10:10:46 centos9s groupadd[11554]: group added to /etc/gshadow: name=apache
+Oct 27 10:10:46 centos9s groupadd[11554]: new group: name=apache, GID=48
+Oct 27 10:10:46 centos9s useradd[11563]: new user: name=apache, UID=48, GID=48, home=/usr/share/httpd, shell=/sbin/nologin, from=none
+Oct 27 10:10:49 centos9s sudo[11518]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:10:50 centos9s sudo[12714]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pxzudnhypoytaihuunvrzssuadcsheou ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559849.7560055-9274-180505682017138/AnsiballZ_firewalld.py
+Oct 27 10:10:50 centos9s sudo[12714]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:10:51 centos9s sudo[12714]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:11:29 centos9s sudo[14551]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zruwcrqnqwehnwmhawotritzoimsfmcm ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559888.986621-9289-202508804935230/AnsiballZ_setup.py
+Oct 27 10:11:29 centos9s sudo[14551]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:11:30 centos9s sudo[14551]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:11:41 centos9s sudo[14695]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-hqivityrykvrnwpxtniomdjvzstnrqsm ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559901.1457758-9304-63927295896823/AnsiballZ_setup.py
+Oct 27 10:11:41 centos9s sudo[14695]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:11:42 centos9s sudo[14695]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:11:43 centos9s sudo[14839]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-woxipeogitustpelwunippibhnfdccmi ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559902.662954-9315-44787860965753/AnsiballZ_dnf.py
+Oct 27 10:11:43 centos9s sudo[14839]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:11:44 centos9s sudo[14839]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:11:44 centos9s sudo[14950]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pzvuydjmgjmrxurrwbqbbtgvjoqiufjv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559904.5093315-9324-43866150974412/AnsiballZ_firewalld.py
+Oct 27 10:11:44 centos9s sudo[14950]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:11:45 centos9s sudo[14950]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:12:01 centos9s sshd[14970]: Accepted publickey for vagrant from 192.168.10.10 port 37748 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:12:01 centos9s sshd[14970]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:12:23 centos9s sudo[14998]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/systemctl start firewalld
+Oct 27 10:12:23 centos9s sudo[14998]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:12:23 centos9s sudo[14998]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:12:38 centos9s sshd[14973]: Received disconnect from 192.168.10.10 port 37748:11: disconnected by user
+Oct 27 10:12:38 centos9s sshd[14973]: Disconnected from user vagrant 192.168.10.10 port 37748
+Oct 27 10:12:38 centos9s sshd[14970]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:12:41 centos9s sudo[15159]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tcsfajhpcvuzsberqytbmckidytmqivd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559961.243704-9339-87768988822880/AnsiballZ_setup.py
+Oct 27 10:12:41 centos9s sudo[15159]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:12:42 centos9s sudo[15159]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:12:43 centos9s sudo[15303]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-evmitcocbhulsiodrkjcqqmdarjfgqko ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559962.7549562-9350-42309760773279/AnsiballZ_dnf.py
+Oct 27 10:12:43 centos9s sudo[15303]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:12:44 centos9s sudo[15303]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:12:44 centos9s sudo[15414]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-sketyputjiwavahxqfwjxlkcvseguosj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761559964.3815832-9359-217065311297535/AnsiballZ_firewalld.py
+Oct 27 10:12:44 centos9s sudo[15414]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:12:45 centos9s sudo[15414]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:13:45 centos9s sshd[10964]: Received disconnect from 192.168.10.10 port 35028:11: disconnected by user
+Oct 27 10:13:45 centos9s sshd[10964]: Disconnected from user vagrant 192.168.10.10 port 35028
+Oct 27 10:13:45 centos9s sshd[10951]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:14:43 centos9s sshd[15436]: Accepted publickey for vagrant from 192.168.10.10 port 35080 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:14:43 centos9s systemd[15440]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:14:43 centos9s sshd[15436]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:14:44 centos9s sudo[15575]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zuqqkungvfudicsxrpcktahpgrulmvtf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560083.992279-9375-112037359994834/AnsiballZ_setup.py
+Oct 27 10:14:44 centos9s sudo[15575]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:14:45 centos9s sudo[15575]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:14:45 centos9s sudo[15719]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dvbnfpwgjvdhsechvljcyhyblrseyeuo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560085.5066006-9389-171300066306493/AnsiballZ_dnf.py
+Oct 27 10:14:45 centos9s sudo[15719]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:14:47 centos9s sudo[15719]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:14:47 centos9s sudo[15830]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-kgwbhczqxknfzstrvfkjdrielqnhhfem ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560087.2791736-9398-77874426872346/AnsiballZ_firewalld.py
+Oct 27 10:14:47 centos9s sudo[15830]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:14:47 centos9s sudo[15830]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:15:13 centos9s sudo[15975]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ihzsydjhkfgnrtjpmrytnxbniqtzrzgd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560112.8859684-9415-78404048449671/AnsiballZ_setup.py
+Oct 27 10:15:13 centos9s sudo[15975]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:15:14 centos9s sudo[15975]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:15:14 centos9s sudo[16119]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-uevrenxjthqjjtfwxcnmfgaolaskaknq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560114.345552-9426-115064731949184/AnsiballZ_dnf.py
+Oct 27 10:15:14 centos9s sudo[16119]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:15:15 centos9s sudo[16119]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:15:16 centos9s sudo[16230]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wbegwuzkbcpprmzyfvkjrspkccdgofqo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560116.14274-9435-51304700408550/AnsiballZ_firewalld.py
+Oct 27 10:15:16 centos9s sudo[16230]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:15:16 centos9s sudo[16230]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:16:16 centos9s sshd[15449]: Received disconnect from 192.168.10.10 port 35080:11: disconnected by user
+Oct 27 10:16:16 centos9s sshd[15449]: Disconnected from user vagrant 192.168.10.10 port 35080
+Oct 27 10:16:16 centos9s sshd[15436]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:16:52 centos9s sshd[16252]: Accepted publickey for vagrant from 192.168.10.10 port 57228 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:16:52 centos9s systemd[16256]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:16:52 centos9s sshd[16252]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:16:53 centos9s sudo[16391]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-nehjhajrbtjfvshdxccxunqzocbeovvg ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560212.4511302-9452-279521026672728/AnsiballZ_setup.py
+Oct 27 10:16:53 centos9s sudo[16391]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:16:53 centos9s sudo[16391]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:16:54 centos9s sudo[16535]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-poappmktdnilequkjsszjcppbuzmriid ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560213.9542665-9466-160065492927978/AnsiballZ_dnf.py
+Oct 27 10:16:54 centos9s sudo[16535]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:16:54 centos9s sudo[16535]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:17:19 centos9s sudo[16664]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pthdacihjbwodhyucijsxzocbhlsksdj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560239.3252192-9480-25247129545335/AnsiballZ_setup.py
+Oct 27 10:17:19 centos9s sudo[16664]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:17:20 centos9s sudo[16664]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:17:21 centos9s sudo[16808]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-gwymyufamxjxybmooyiuuvknmwzwumei ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560240.8964465-9491-137114351140064/AnsiballZ_dnf.py
+Oct 27 10:17:21 centos9s sudo[16808]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:17:22 centos9s sudo[16808]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:17:23 centos9s sudo[16921]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-uuytxrhofoojymjggghpqpbmtsrvadck ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560242.952757-9500-89199626089229/AnsiballZ_firewalld.py
+Oct 27 10:17:23 centos9s sudo[16921]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:17:23 centos9s sudo[16921]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:18:23 centos9s sshd[16265]: Received disconnect from 192.168.10.10 port 57228:11: disconnected by user
+Oct 27 10:18:23 centos9s sshd[16265]: Disconnected from user vagrant 192.168.10.10 port 57228
+Oct 27 10:18:23 centos9s sshd[16252]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:18:56 centos9s sshd[16998]: Accepted publickey for vagrant from 192.168.10.10 port 51458 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:18:56 centos9s systemd[17002]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:18:57 centos9s sshd[16998]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:18:57 centos9s sudo[17137]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qfrtrkglewqvdxhbnhzjrjwzalhdkbxz ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560337.1292908-9520-253455789075586/AnsiballZ_setup.py
+Oct 27 10:18:57 centos9s sudo[17137]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:18:58 centos9s sudo[17137]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:18:59 centos9s sudo[17281]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-cvuinkcuxiwrdeupoxqatftcolpxbbjj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560338.617798-9534-31195133528915/AnsiballZ_dnf.py
+Oct 27 10:18:59 centos9s sudo[17281]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:19:00 centos9s sudo[17281]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:19:00 centos9s sudo[17392]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wqjaumweypvvhszyndhicnlexxvxzbpb ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560340.3045776-9543-196360377424279/AnsiballZ_firewalld.py
+Oct 27 10:19:00 centos9s sudo[17392]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:19:00 centos9s sudo[17392]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:20:01 centos9s sshd[17011]: Received disconnect from 192.168.10.10 port 51458:11: disconnected by user
+Oct 27 10:20:01 centos9s sshd[17011]: Disconnected from user vagrant 192.168.10.10 port 51458
+Oct 27 10:20:01 centos9s sshd[16998]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:20:08 centos9s sshd[17468]: Accepted publickey for vagrant from 192.168.10.10 port 41456 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:20:08 centos9s sshd[17468]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:20:09 centos9s sudo[17597]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vagqmdthnrfrljhgdexjttbuxksngbtw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560408.615643-9572-187402517669031/AnsiballZ_setup.py
+Oct 27 10:20:09 centos9s sudo[17597]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:20:09 centos9s sudo[17597]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:20:10 centos9s sudo[17741]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-eqdfejkjpoochtwvdpqoxfsjfdindaje ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560410.063715-9586-35793024212751/AnsiballZ_dnf.py
+Oct 27 10:20:10 centos9s sudo[17741]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:20:11 centos9s sudo[17741]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:20:12 centos9s sudo[17852]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-hjhdprgbfdifuvbapehoctzzilmpgykc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560411.7249894-9595-238274641040112/AnsiballZ_firewalld.py
+Oct 27 10:20:12 centos9s sudo[17852]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:20:12 centos9s sudo[17852]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:20:13 centos9s sudo[17962]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-xxrprciujrwaeqzclekpjbpfhamaawnu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560412.6343184-9604-205081348335084/AnsiballZ_stat.py
+Oct 27 10:20:13 centos9s sudo[17962]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:20:13 centos9s sudo[17962]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:20:13 centos9s sudo[18052]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bvzqlncuoonptlqedaecvfuxftdpwsfc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560412.6343184-9604-205081348335084/AnsiballZ_copy.py
+Oct 27 10:20:13 centos9s sudo[18052]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:20:13 centos9s sudo[18052]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:21:13 centos9s sshd[17471]: Received disconnect from 192.168.10.10 port 41456:11: disconnected by user
+Oct 27 10:21:13 centos9s sshd[17471]: Disconnected from user vagrant 192.168.10.10 port 41456
+Oct 27 10:21:13 centos9s sshd[17468]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:27:37 centos9s sshd[18082]: Accepted publickey for vagrant from 192.168.10.10 port 60800 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:27:37 centos9s systemd[18086]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:27:37 centos9s sshd[18082]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:27:38 centos9s sudo[18221]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zeidwmxyanfjmoshjlctdkaslpnydepr ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560857.4398-9638-193244325992475/AnsiballZ_setup.py
+Oct 27 10:27:38 centos9s sudo[18221]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:38 centos9s sudo[18221]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:39 centos9s sudo[18365]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vnvfewnxintbwyukdcviyrjnxllifrgd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560859.0064454-9655-206808135408481/AnsiballZ_dnf.py
+Oct 27 10:27:39 centos9s sudo[18365]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:40 centos9s sudo[18365]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:41 centos9s sudo[18476]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tgaqqtvqqpljsrmihkgaluymploqcluj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560860.7048392-9664-232617199871005/AnsiballZ_firewalld.py
+Oct 27 10:27:41 centos9s sudo[18476]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:41 centos9s sudo[18476]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:41 centos9s sudo[18586]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-upzwwzaioyhxfkdnlwgrfpkjxsfilfuv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560861.5528572-9673-205448658797581/AnsiballZ_stat.py
+Oct 27 10:27:41 centos9s sudo[18586]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:42 centos9s sudo[18586]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:42 centos9s sudo[18643]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jdylsmgrdsdirmhcxgurjgbrssgbcpnf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560861.5528572-9673-205448658797581/AnsiballZ_file.py
+Oct 27 10:27:42 centos9s sudo[18643]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:42 centos9s sudo[18643]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:43 centos9s sudo[18753]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tmzlvwpgdnilrocqkpdhslozlrgrukax ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560862.8164024-9686-105356608985824/AnsiballZ_stat.py
+Oct 27 10:27:43 centos9s sudo[18753]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:43 centos9s sudo[18753]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:43 centos9s sudo[18841]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lukdexbfoaxorlshoeatquqhdhwzqpiv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560862.8164024-9686-105356608985824/AnsiballZ_copy.py
+Oct 27 10:27:43 centos9s sudo[18841]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:43 centos9s sudo[18841]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:44 centos9s sudo[18951]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-yitrskbnhbuirbualrghqvgmfjqdseql ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560863.9735997-9702-134810971606813/AnsiballZ_systemd.py
+Oct 27 10:27:44 centos9s sudo[18951]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:44 centos9s sudo[18951]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:53 centos9s sudo[19105]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-iantkdphbremozlmbviqdamjuxzqwgks ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560873.2254233-9716-147795412428004/AnsiballZ_setup.py
+Oct 27 10:27:53 centos9s sudo[19105]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:54 centos9s sudo[19105]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:55 centos9s sudo[19249]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dzdljvbbscybkvcvipglccdfoywieaoq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560874.719286-9727-70286468254379/AnsiballZ_dnf.py
+Oct 27 10:27:55 centos9s sudo[19249]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:56 centos9s sudo[19249]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:56 centos9s sudo[19360]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-kjqcfvaxtqjcqbcirbyuwvmhmtlljtuo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560876.3324523-9736-7395838622480/AnsiballZ_firewalld.py
+Oct 27 10:27:56 centos9s sudo[19360]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:56 centos9s sudo[19360]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:57 centos9s sudo[19470]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-aisvdtpxukhsfdtmvhkpitouoypqvqia ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560877.1292164-9745-44545830548597/AnsiballZ_stat.py
+Oct 27 10:27:57 centos9s sudo[19470]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:57 centos9s sudo[19470]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:58 centos9s sudo[19527]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qjhfmbpwwhjuwlvtpyajyfxpltylfuut ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560877.1292164-9745-44545830548597/AnsiballZ_file.py
+Oct 27 10:27:58 centos9s sudo[19527]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:58 centos9s sudo[19527]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:58 centos9s sudo[19637]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pbmdwjpfemoyonglfzkqisipmtervkdt ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560878.343723-9758-43971837999136/AnsiballZ_stat.py
+Oct 27 10:27:58 centos9s sudo[19637]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:58 centos9s sudo[19637]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:27:58 centos9s sudo[19694]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ppkprpbpebufwxmvrtjfgqljwenubptx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761560878.343723-9758-43971837999136/AnsiballZ_file.py
+Oct 27 10:27:58 centos9s sudo[19694]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:27:59 centos9s sudo[19694]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:28:07 centos9s sshd[19714]: Accepted publickey for vagrant from 192.168.10.10 port 33718 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:28:07 centos9s sshd[19714]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:28:59 centos9s sshd[18095]: Received disconnect from 192.168.10.10 port 60800:11: disconnected by user
+Oct 27 10:28:59 centos9s sshd[18095]: Disconnected from user vagrant 192.168.10.10 port 60800
+Oct 27 10:28:59 centos9s sshd[18082]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:29:12 centos9s sudo[19752]: vagrant : TTY=pts/0 ; PWD=/etc/nginx ; USER=root ; COMMAND=/bin/rm nginx.conf
+Oct 27 10:29:12 centos9s sudo[19752]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:29:12 centos9s sudo[19752]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:30:36 centos9s sshd[19717]: Received disconnect from 192.168.10.10 port 33718:11: disconnected by user
+Oct 27 10:30:36 centos9s sshd[19717]: Disconnected from user vagrant 192.168.10.10 port 33718
+Oct 27 10:30:36 centos9s sshd[19714]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:30:56 centos9s sshd[19783]: Accepted publickey for vagrant from 192.168.10.10 port 49764 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:30:56 centos9s systemd[19787]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:30:57 centos9s sshd[19783]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:30:57 centos9s sudo[19922]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pvjjeheemtemnkkotndjuoosobtjzedd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561057.2331696-9784-270634182157367/AnsiballZ_setup.py
+Oct 27 10:30:57 centos9s sudo[19922]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:30:58 centos9s sudo[19922]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:30:59 centos9s sudo[20066]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mphacbkspyajoozbbwmsjwuaukrfooad ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561058.7143483-9798-64789889951477/AnsiballZ_dnf.py
+Oct 27 10:30:59 centos9s sudo[20066]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:00 centos9s sudo[20066]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:01 centos9s sudo[20179]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-nyymlnacippeuzkgxrkvwaqavqhmattu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561060.7341783-9807-114370361631993/AnsiballZ_firewalld.py
+Oct 27 10:31:01 centos9s sudo[20179]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:01 centos9s sudo[20179]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:01 centos9s sudo[20289]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ukzhxxmngmajcezdbnjwgkcrcligosmj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561061.5573423-9816-11344676086832/AnsiballZ_stat.py
+Oct 27 10:31:01 centos9s sudo[20289]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:02 centos9s sudo[20289]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:02 centos9s sudo[20377]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ulusioycneyarilzfhdphhtifolfcqmf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561061.5573423-9816-11344676086832/AnsiballZ_copy.py
+Oct 27 10:31:02 centos9s sudo[20377]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:02 centos9s sudo[20377]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:03 centos9s sudo[20487]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-nlhlkplyolznvuksmeayiuhlwvrkvxmh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561062.8471777-9832-45109127465708/AnsiballZ_stat.py
+Oct 27 10:31:03 centos9s sudo[20487]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:03 centos9s sudo[20487]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:03 centos9s sudo[20578]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vjactzwiyjednvtuukfvuhrixtycssaf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561062.8471777-9832-45109127465708/AnsiballZ_copy.py
+Oct 27 10:31:03 centos9s sudo[20578]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:03 centos9s sudo[20578]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:31:04 centos9s sudo[20688]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tsdhxcjlvnqhbzicrefbnyaokdfznbsp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761561063.9393175-9848-184030288278054/AnsiballZ_systemd.py
+Oct 27 10:31:04 centos9s sudo[20688]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:31:04 centos9s sudo[20688]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:32:04 centos9s sshd[19796]: Received disconnect from 192.168.10.10 port 49764:11: disconnected by user
+Oct 27 10:32:04 centos9s sshd[19796]: Disconnected from user vagrant 192.168.10.10 port 49764
+Oct 27 10:32:04 centos9s sshd[19783]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:52:03 centos9s sshd[20723]: Accepted publickey for vagrant from 192.168.10.10 port 39944 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:52:03 centos9s systemd[20727]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:52:03 centos9s sshd[20723]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:52:04 centos9s sudo[20862]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ymyxidcntnwzhfbrmfifnluitskghjdc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562323.7215314-9927-250991793911746/AnsiballZ_setup.py
+Oct 27 10:52:04 centos9s sudo[20862]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:05 centos9s sudo[20862]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:05 centos9s sudo[21006]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-tbgbxtltmrmdjxmcjclfjliluroascij ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562325.2701359-9943-99608069338185/AnsiballZ_dnf.py
+Oct 27 10:52:05 centos9s sudo[21006]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:07 centos9s sudo[21006]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:07 centos9s sudo[21119]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ddvsiricnhnxijyejkpohqizkuymbthn ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562327.4224348-9952-224081406980521/AnsiballZ_firewalld.py
+Oct 27 10:52:07 centos9s sudo[21119]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:08 centos9s sudo[21119]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:08 centos9s sudo[21229]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-fwqsyohpeawvgpuktohknkgfsigbvxzd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562328.2486446-9961-203342572344357/AnsiballZ_stat.py
+Oct 27 10:52:08 centos9s sudo[21229]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:08 centos9s sudo[21229]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:09 centos9s sudo[21319]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mojjamdnyfdvuceamhddkzdtdhqfuxkj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562328.2486446-9961-203342572344357/AnsiballZ_copy.py
+Oct 27 10:52:09 centos9s sudo[21319]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:09 centos9s sudo[21319]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:09 centos9s sudo[21429]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-klxdjuvwhmhrhdcihbqjwgpyfgkqalia ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562329.5720441-9977-161097143667683/AnsiballZ_stat.py
+Oct 27 10:52:09 centos9s sudo[21429]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:10 centos9s sudo[21429]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:10 centos9s sudo[21519]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-iozoxkypjpjmqdvxrfzoewqaakwiakvq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562329.5720441-9977-161097143667683/AnsiballZ_copy.py
+Oct 27 10:52:10 centos9s sudo[21519]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:10 centos9s sudo[21519]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:52:11 centos9s sudo[21629]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mbbdmpizrhsppkdqewgyzwbbmyasfwjf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562330.6546986-9993-109511882675952/AnsiballZ_systemd.py
+Oct 27 10:52:11 centos9s sudo[21629]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:52:11 centos9s sudo[21629]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:53:11 centos9s sshd[20736]: Received disconnect from 192.168.10.10 port 39944:11: disconnected by user
+Oct 27 10:53:11 centos9s sshd[20736]: Disconnected from user vagrant 192.168.10.10 port 39944
+Oct 27 10:53:11 centos9s sshd[20723]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:55:32 centos9s sshd[21658]: Accepted publickey for vagrant from 192.168.10.10 port 46972 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:55:32 centos9s systemd[21662]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:55:32 centos9s sshd[21658]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:55:41 centos9s sudo[21694]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/dnf list installed nginx
+Oct 27 10:55:41 centos9s sudo[21694]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:55:42 centos9s sudo[21694]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:56:03 centos9s sudo[21700]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/systemctl status nginx -l
+Oct 27 10:56:03 centos9s sudo[21700]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:56:18 centos9s sudo[21700]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:56:54 centos9s sshd[21671]: Received disconnect from 192.168.10.10 port 46972:11: disconnected by user
+Oct 27 10:56:54 centos9s sshd[21671]: Disconnected from user vagrant 192.168.10.10 port 46972
+Oct 27 10:56:54 centos9s sshd[21658]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:57:55 centos9s sshd[21705]: Accepted publickey for vagrant from 192.168.10.10 port 51150 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:57:56 centos9s systemd[21709]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:57:56 centos9s sshd[21705]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:59:18 centos9s sshd[21718]: Received disconnect from 192.168.10.10 port 51150:11: disconnected by user
+Oct 27 10:59:18 centos9s sshd[21718]: Disconnected from user vagrant 192.168.10.10 port 51150
+Oct 27 10:59:18 centos9s sshd[21705]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 10:59:22 centos9s sshd[21773]: Accepted publickey for vagrant from 192.168.10.10 port 37080 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:59:22 centos9s sshd[21773]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:59:23 centos9s sudo[21902]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bxcpdrboowayvdzjzwudqmduydjnodfn ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562762.675577-10030-182054433800605/AnsiballZ_setup.py
+Oct 27 10:59:23 centos9s sudo[21902]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:24 centos9s sudo[21902]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:24 centos9s sudo[22046]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vbmkahwczmpodxxlhdnmhetetlndrdxu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562764.2099388-10044-169019926641182/AnsiballZ_dnf.py
+Oct 27 10:59:24 centos9s sudo[22046]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:26 centos9s sudo[22046]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:26 centos9s sudo[22159]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-omfrhhmnglamrldtyvyopktbiswhxzbb ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562766.3211663-10053-233242026187579/AnsiballZ_firewalld.py
+Oct 27 10:59:26 centos9s sudo[22159]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:27 centos9s sudo[22159]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:27 centos9s sudo[22269]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mtnupcfvdrfyxgoyhmkrotzafslxysrr ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562767.2734904-10062-200817131665396/AnsiballZ_stat.py
+Oct 27 10:59:27 centos9s sudo[22269]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:27 centos9s sudo[22269]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:28 centos9s sudo[22326]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jwetwzlioddiirsznpklaggxoivjtckw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562767.2734904-10062-200817131665396/AnsiballZ_file.py
+Oct 27 10:59:28 centos9s sudo[22326]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:28 centos9s sudo[22326]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:28 centos9s sudo[22436]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vdwgqopxmiilnnxgprfbmdqidtpbnoee ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562768.4445736-10075-220557065469226/AnsiballZ_stat.py
+Oct 27 10:59:28 centos9s sudo[22436]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:28 centos9s sudo[22436]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:29 centos9s sudo[22493]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-msxbmzljfasjeqklklstccaxmpyptkjp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761562768.4445736-10075-220557065469226/AnsiballZ_file.py
+Oct 27 10:59:29 centos9s sudo[22493]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:29 centos9s sudo[22493]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:37 centos9s sshd[22513]: Accepted publickey for vagrant from 192.168.10.10 port 43460 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 10:59:37 centos9s sshd[22513]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 10:59:55 centos9s sudo[22545]: vagrant : TTY=pts/0 ; PWD=/etc ; USER=root ; COMMAND=/bin/rm php-fpm.con
+Oct 27 10:59:55 centos9s sudo[22545]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:55 centos9s sudo[22545]: pam_unix(sudo:session): session closed for user root
+Oct 27 10:59:58 centos9s sudo[22548]: vagrant : TTY=pts/0 ; PWD=/etc ; USER=root ; COMMAND=/bin/rm php-fpm.conf
+Oct 27 10:59:58 centos9s sudo[22548]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 10:59:58 centos9s sudo[22548]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:00:29 centos9s sshd[21776]: Received disconnect from 192.168.10.10 port 37080:11: disconnected by user
+Oct 27 11:00:29 centos9s sshd[21776]: Disconnected from user vagrant 192.168.10.10 port 37080
+Oct 27 11:00:29 centos9s sshd[21773]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:00:38 centos9s sudo[22570]: vagrant : TTY=pts/0 ; PWD=/etc/nginx ; USER=root ; COMMAND=/bin/rm nginx.conf
+Oct 27 11:00:38 centos9s sudo[22570]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:00:38 centos9s sudo[22570]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:00:44 centos9s sshd[22516]: Received disconnect from 192.168.10.10 port 43460:11: disconnected by user
+Oct 27 11:00:44 centos9s sshd[22516]: Disconnected from user vagrant 192.168.10.10 port 43460
+Oct 27 11:00:44 centos9s sshd[22513]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:06:47 centos9s sshd[22589]: Accepted publickey for vagrant from 192.168.10.10 port 56176 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:06:47 centos9s systemd[22593]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:06:47 centos9s sshd[22589]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:06:48 centos9s sudo[22729]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-aczxegmsrecmfeixauxvyvqocwjguksl ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563207.6690657-10177-128641065004727/AnsiballZ_setup.py
+Oct 27 11:06:48 centos9s sudo[22729]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:48 centos9s sudo[22729]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:49 centos9s sudo[22873]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mnsezarmzyxrufvouppfgrfkstwlxhnd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563209.1507845-10191-122007407911318/AnsiballZ_dnf.py
+Oct 27 11:06:49 centos9s sudo[22873]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:51 centos9s sudo[22873]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:51 centos9s sudo[22986]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pfvjhgoddwmnqbmkjplivgcstxgfxrga ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563211.333432-10200-191662223670405/AnsiballZ_firewalld.py
+Oct 27 11:06:51 centos9s sudo[22986]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:52 centos9s sudo[22986]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:52 centos9s sudo[23096]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mjsewysyebqddjymcmqyrmitqievvsxt ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563212.144646-10209-212736625921200/AnsiballZ_stat.py
+Oct 27 11:06:52 centos9s sudo[23096]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:52 centos9s sudo[23096]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:53 centos9s sudo[23184]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ozivnfkmbkmryfwfbymndevwmvngjiig ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563212.144646-10209-212736625921200/AnsiballZ_copy.py
+Oct 27 11:06:53 centos9s sudo[23184]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:53 centos9s sudo[23184]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:53 centos9s sudo[23294]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ijgbfhadhkuuebsldjvaloxmckhkpdym ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563213.4280694-10225-252696584826389/AnsiballZ_stat.py
+Oct 27 11:06:53 centos9s sudo[23294]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:53 centos9s sudo[23294]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:54 centos9s sudo[23382]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lvozrzvxvpsiccvxydgrdcrhhosddcwa ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563213.4280694-10225-252696584826389/AnsiballZ_copy.py
+Oct 27 11:06:54 centos9s sudo[23382]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:54 centos9s sudo[23382]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:54 centos9s sudo[23492]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-arcbwlmqtyqnlgwmwsnpkafgadaelazl ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563214.4726164-10241-211542067768367/AnsiballZ_systemd.py
+Oct 27 11:06:54 centos9s sudo[23492]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:55 centos9s sudo[23492]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:06:55 centos9s sudo[23610]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-sklrgbcdpbboztdaeffyrxyenrpacriw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761563215.4904392-10250-138939053072016/AnsiballZ_systemd.py
+Oct 27 11:06:55 centos9s sudo[23610]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:06:56 centos9s sudo[23610]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:07:56 centos9s sshd[22603]: Received disconnect from 192.168.10.10 port 56176:11: disconnected by user
+Oct 27 11:07:56 centos9s sshd[22603]: Disconnected from user vagrant 192.168.10.10 port 56176
+Oct 27 11:07:56 centos9s sshd[22589]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:27:11 centos9s sshd[23649]: Accepted publickey for vagrant from 192.168.10.10 port 38642 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:27:11 centos9s systemd[23653]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:27:11 centos9s sshd[23649]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:27:24 centos9s sudo[24073]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ofjxytljndvfcbvhdxymgjzfzhmcpzaf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564443.9446924-10349-135018132486843/AnsiballZ_setup.py
+Oct 27 11:27:24 centos9s sudo[24073]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:27:25 centos9s sudo[24073]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:27:25 centos9s sudo[24217]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bamiayvntfppmnbzncuewhnccqvkbbev ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564445.4201813-10360-45989502257902/AnsiballZ_dnf.py
+Oct 27 11:27:25 centos9s sudo[24217]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:27:29 centos9s sudo[24217]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:27:30 centos9s sudo[24580]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ahmcpwipwpuzvwnbjobknylxlhwmknut ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564449.9725842-10369-157023014699781/AnsiballZ_dnf.py
+Oct 27 11:27:30 centos9s sudo[24580]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:27:34 centos9s sudo[24580]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:10 centos9s sudo[24982]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-amywpuxplzhlaoearytwpwtvrahwnlym ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564490.1336727-10384-160435122312929/AnsiballZ_setup.py
+Oct 27 11:28:10 centos9s sudo[24982]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:11 centos9s sudo[24982]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:25 centos9s sudo[25161]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zhqzgtnavphqurcbwoxsfoisbifvyxoi ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564504.9145937-10400-259303461906607/AnsiballZ_setup.py
+Oct 27 11:28:25 centos9s sudo[25161]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:26 centos9s sudo[25161]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:26 centos9s sudo[25305]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-xtdrpvnjppoulenhspgclowxprgfsucr ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564506.2851772-10411-138710484269877/AnsiballZ_dnf.py
+Oct 27 11:28:26 centos9s sudo[25305]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:26 centos9s sudo[25305]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:35 centos9s sudo[25450]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-shltmstcvfogexkuwzfmbgzawtjzqhcp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564515.3714345-10426-163652912507827/AnsiballZ_setup.py
+Oct 27 11:28:35 centos9s sudo[25450]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:36 centos9s sudo[25450]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:37 centos9s sudo[25594]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-rocukzgfcvgcbplzstbirnjnvdqvekcw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564516.783248-10437-223959745497350/AnsiballZ_dnf.py
+Oct 27 11:28:37 centos9s sudo[25594]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:38 centos9s sudo[25594]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:28:38 centos9s sudo[25705]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pfkunozlkbpblyidcthpsuvwcpxtiwpr ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564518.4592292-10446-188700383695506/AnsiballZ_dnf.py
+Oct 27 11:28:38 centos9s sudo[25705]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:28:39 centos9s sudo[25705]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:29:39 centos9s sshd[23663]: Received disconnect from 192.168.10.10 port 38642:11: disconnected by user
+Oct 27 11:29:39 centos9s sshd[23663]: Disconnected from user vagrant 192.168.10.10 port 38642
+Oct 27 11:29:39 centos9s sshd[23649]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:30:02 centos9s sshd[25728]: Accepted publickey for vagrant from 192.168.10.10 port 50370 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:30:02 centos9s systemd[25733]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:30:02 centos9s sshd[25728]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:30:09 centos9s sudo[26069]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jmjasjnzgrmmisvueuafadlkmdonrdvw ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564608.5320656-10488-199505254108106/AnsiballZ_setup.py
+Oct 27 11:30:09 centos9s sudo[26069]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:30:09 centos9s sudo[26069]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:30:09 centos9s sudo[26128]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-yoirinfmnybxvsgzoeblwlhxzzgxseim ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761564608.5320656-10488-199505254108106/AnsiballZ_dnf.py
+Oct 27 11:30:09 centos9s sudo[26128]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:30:11 centos9s sudo[26128]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:31:12 centos9s sshd[25742]: Received disconnect from 192.168.10.10 port 50370:11: disconnected by user
+Oct 27 11:31:12 centos9s sshd[25742]: Disconnected from user vagrant 192.168.10.10 port 50370
+Oct 27 11:31:12 centos9s sshd[25728]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:55:05 centos9s sshd[26297]: Accepted publickey for vagrant from 192.168.10.10 port 37854 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:55:05 centos9s systemd[26301]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:55:05 centos9s sshd[26297]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:55:06 centos9s sudo[26436]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-omoguukybuzmwbivucghivnitjnbzxgd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566105.8780432-10514-232315416461408/AnsiballZ_setup.py
+Oct 27 11:55:06 centos9s sudo[26436]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:55:06 centos9s sudo[26436]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:55:10 centos9s sudo[26564]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wftcnpaierkbgndhavuzjgkyxlyiwkvx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566110.2574596-10534-267256888706958/AnsiballZ_setup.py
+Oct 27 11:55:10 centos9s sudo[26564]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:55:11 centos9s sudo[26564]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:56:11 centos9s sshd[26310]: Received disconnect from 192.168.10.10 port 37854:11: disconnected by user
+Oct 27 11:56:11 centos9s sshd[26310]: Disconnected from user vagrant 192.168.10.10 port 37854
+Oct 27 11:56:11 centos9s sshd[26297]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:56:43 centos9s sshd[26572]: Accepted publickey for vagrant from 192.168.10.10 port 41538 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:56:44 centos9s systemd[26576]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:56:44 centos9s sshd[26572]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:56:44 centos9s sudo[26711]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-heszrveytxszhlknxuczshmvskmazjsn ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566204.2174044-10549-152015697487854/AnsiballZ_setup.py
+Oct 27 11:56:44 centos9s sudo[26711]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:56:45 centos9s sudo[26711]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:56:46 centos9s sudo[26855]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-iqpoxczisjnfcfgstbyqoyxmmzkvddze ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566205.6528885-10563-103999296335942/AnsiballZ_dnf.py
+Oct 27 11:56:46 centos9s sudo[26855]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:56:47 centos9s sudo[26855]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:57:47 centos9s sshd[26585]: Received disconnect from 192.168.10.10 port 41538:11: disconnected by user
+Oct 27 11:57:47 centos9s sshd[26585]: Disconnected from user vagrant 192.168.10.10 port 41538
+Oct 27 11:57:47 centos9s sshd[26572]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 11:59:34 centos9s sshd[26879]: Accepted publickey for vagrant from 192.168.10.10 port 39076 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 11:59:35 centos9s systemd[26883]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:59:35 centos9s sshd[26879]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 11:59:35 centos9s sudo[27018]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jrybhztwrhcbqqigcolydmhuwvwbgjlc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566375.2118597-10580-272791843118951/AnsiballZ_setup.py
+Oct 27 11:59:35 centos9s sudo[27018]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:36 centos9s sudo[27018]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:59:37 centos9s sudo[27162]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qqnpntfihgcscmrobjeaqlpbqdeosvic ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566376.7240934-10594-212265609556353/AnsiballZ_command.py
+Oct 27 11:59:37 centos9s sudo[27162]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:37 centos9s sudo[27162]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:59:37 centos9s sudo[27273]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-aakpobvajlbmhwwudeexdfnqwdrrdaxc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566377.4345663-10605-198401151016162/AnsiballZ_dnf.py
+Oct 27 11:59:37 centos9s sudo[27273]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:38 centos9s sudo[27273]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:59:48 centos9s sudo[27419]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ygmouzgabletbjhaqityqiprwzrlhrzz ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566388.265369-10621-62191253805324/AnsiballZ_setup.py
+Oct 27 11:59:48 centos9s sudo[27419]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:49 centos9s sudo[27419]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:59:50 centos9s sudo[27563]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qgihrwqmboicmmvdihnhgymjmerhzmzd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566389.7208598-10632-81383394460759/AnsiballZ_command.py
+Oct 27 11:59:50 centos9s sudo[27563]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:50 centos9s sudo[27563]: pam_unix(sudo:session): session closed for user root
+Oct 27 11:59:50 centos9s sudo[27674]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lfntkxhufpmyqfnkqxezyeitkwtrzppl ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566390.3684816-10643-60555826193320/AnsiballZ_dnf.py
+Oct 27 11:59:50 centos9s sudo[27674]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 11:59:51 centos9s sudo[27674]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:00:23 centos9s sudo[27827]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-hlswrzsisspuzavxgxsjngzwgemffnbv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566422.8417487-10660-96586266474392/AnsiballZ_setup.py
+Oct 27 12:00:23 centos9s sudo[27827]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:00:24 centos9s sudo[27827]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:00:24 centos9s sudo[27971]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-znyfvjbbluodewirzqrhvzbcsnskmsbm ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566424.220871-10671-1850871437664/AnsiballZ_command.py
+Oct 27 12:00:24 centos9s sudo[27971]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:00:24 centos9s sudo[27971]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:00:25 centos9s sudo[28082]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-jkgqdyczbgqgohzwzppauarnuxdyympu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761566424.8716505-10682-230887074220963/AnsiballZ_dnf.py
+Oct 27 12:00:25 centos9s sudo[28082]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:00:26 centos9s sudo[28082]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:01:26 centos9s sshd[26892]: Received disconnect from 192.168.10.10 port 39076:11: disconnected by user
+Oct 27 12:01:26 centos9s sshd[26892]: Disconnected from user vagrant 192.168.10.10 port 39076
+Oct 27 12:01:26 centos9s sshd[26879]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 12:53:12 centos9s sshd[28130]: Accepted publickey for vagrant from 192.168.10.10 port 46736 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 12:53:12 centos9s systemd[28134]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:53:12 centos9s sshd[28130]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:53:56 centos9s sudo[28499]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-iptxvycipbkoibaocggedmnpjpcoswde ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569636.2709663-10819-220677708799855/AnsiballZ_setup.py
+Oct 27 12:53:56 centos9s sudo[28499]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:53:57 centos9s sudo[28499]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:53:58 centos9s sudo[28643]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pndfhsqgkurmzguuvbnpkmwqwbtejlwz ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569637.8655074-10841-156903266406897/AnsiballZ_slurp.py
+Oct 27 12:53:58 centos9s sudo[28643]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:53:58 centos9s sudo[28643]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:54:33 centos9s sudo[28788]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dfygpifjzsyzbttuoqlqcxstfogmutjj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569672.9347005-10865-273960482949008/AnsiballZ_setup.py
+Oct 27 12:54:33 centos9s sudo[28788]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:54:34 centos9s sudo[28788]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:54:34 centos9s sudo[28932]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lfozrzvxyylduinpyprzxvqynovpovdo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569674.3818982-10887-194112075324762/AnsiballZ_slurp.py
+Oct 27 12:54:34 centos9s sudo[28932]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:54:34 centos9s sudo[28932]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:54:35 centos9s sudo[29042]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-prykjlbnoodpyubpkvtauzyuoyrdprku ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569675.0661788-10905-227919687823047/AnsiballZ_file.py
+Oct 27 12:54:35 centos9s sudo[29042]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:54:35 centos9s sudo[29042]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:54:36 centos9s sudo[29154]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wtsbpgrlvdyzzqssezusibofqqcjfhct ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569675.8251002-10923-244231540349312/AnsiballZ_lineinfile.py
+Oct 27 12:54:36 centos9s sudo[29154]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:54:36 centos9s sudo[29154]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:55:36 centos9s sshd[28143]: Received disconnect from 192.168.10.10 port 46736:11: disconnected by user
+Oct 27 12:55:36 centos9s sshd[28143]: Disconnected from user vagrant 192.168.10.10 port 46736
+Oct 27 12:55:36 centos9s sshd[28130]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 12:56:01 centos9s sshd[29178]: Accepted publickey for vagrant from 192.168.10.10 port 41512 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 12:56:01 centos9s systemd[29182]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:56:01 centos9s sshd[29178]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:56:02 centos9s sudo[29317]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bpmkoiinlmockhdewoddxstakqwcgwzx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569762.0154302-10947-165213085797983/AnsiballZ_setup.py
+Oct 27 12:56:02 centos9s sudo[29317]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:03 centos9s sudo[29317]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:03 centos9s sudo[29461]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-isjxcyruxsrwzcwfbudwwixwroatkurq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569763.571449-10975-72950393768115/AnsiballZ_slurp.py
+Oct 27 12:56:03 centos9s sudo[29461]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:04 centos9s sudo[29461]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:04 centos9s sudo[29571]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-fkyjagobzxrsjfqtutjnkasqvwqcgshh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569764.2501533-10993-50018272987524/AnsiballZ_file.py
+Oct 27 12:56:04 centos9s sudo[29571]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:04 centos9s sudo[29571]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:05 centos9s sudo[29681]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-amdkbbakcetjbhfijefnhnviqnfrwgsv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569764.9085279-11011-30104728085226/AnsiballZ_lineinfile.py
+Oct 27 12:56:05 centos9s sudo[29681]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:05 centos9s sudo[29681]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:05 centos9s sudo[29791]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-oigjzmvubmwfuumpkwbnhrnfvxdirgqk ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569765.58127-11029-260471307749734/AnsiballZ_stat.py
+Oct 27 12:56:05 centos9s sudo[29791]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:06 centos9s sudo[29791]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:06 centos9s sudo[29879]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-hlodijqhepycckdezeewiggccfblndcu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569765.58127-11029-260471307749734/AnsiballZ_copy.py
+Oct 27 12:56:06 centos9s sudo[29879]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:06 centos9s sudo[29879]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:34 centos9s sudo[30024]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ejepaxztwqwljyjuxspwrabjrfgnwcqv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569794.3645885-11067-269397619996490/AnsiballZ_setup.py
+Oct 27 12:56:34 centos9s sudo[30024]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:35 centos9s sudo[30024]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:36 centos9s sudo[30168]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vxokpgxdgqoqqrsckrrbrcxlgghhiajk ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569795.8464868-11089-199864589925808/AnsiballZ_slurp.py
+Oct 27 12:56:36 centos9s sudo[30168]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:36 centos9s sudo[30168]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:36 centos9s sudo[30278]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ejypoxjrwyxbwoakrheamipsrjzqekwh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569796.5219169-11107-110117614053997/AnsiballZ_file.py
+Oct 27 12:56:36 centos9s sudo[30278]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:37 centos9s sudo[30278]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:37 centos9s sudo[30388]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-vohotvxbnkaaxycinxnrqsmzkqupeloz ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569797.1976638-11125-40190729192170/AnsiballZ_lineinfile.py
+Oct 27 12:56:37 centos9s sudo[30388]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:37 centos9s sudo[30388]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:38 centos9s sudo[30498]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dejgbjswircmfnnqurzjyjwduewuscxt ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569797.8724866-11143-12953702749940/AnsiballZ_stat.py
+Oct 27 12:56:38 centos9s sudo[30498]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:38 centos9s sudo[30498]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:56:38 centos9s sudo[30555]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-xkxplpqftekvqxfhwsalxcrxqyrelhzu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569797.8724866-11143-12953702749940/AnsiballZ_file.py
+Oct 27 12:56:38 centos9s sudo[30555]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:56:38 centos9s sudo[30555]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:57:38 centos9s sshd[29191]: Received disconnect from 192.168.10.10 port 41512:11: disconnected by user
+Oct 27 12:57:38 centos9s sshd[29191]: Disconnected from user vagrant 192.168.10.10 port 41512
+Oct 27 12:57:38 centos9s sshd[29178]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 12:59:08 centos9s sshd[30576]: Accepted publickey for vagrant from 192.168.10.10 port 38384 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 12:59:08 centos9s systemd[30580]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:59:08 centos9s sshd[30576]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 12:59:09 centos9s sudo[30715]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qzwggtvhujudmgtbtehllkkiokxnsdtp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569948.8488991-11175-108003580943035/AnsiballZ_setup.py
+Oct 27 12:59:09 centos9s sudo[30715]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:10 centos9s sudo[30715]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:10 centos9s sudo[30859]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-emwjmllsgbubgqztufnwqawtzjbevjvf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569950.3343897-11203-193150682386430/AnsiballZ_slurp.py
+Oct 27 12:59:10 centos9s sudo[30859]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:10 centos9s sudo[30859]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:11 centos9s sudo[30969]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lluemmmfzefxcfskukibqretjwvskvec ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569951.0778923-11221-223544379508194/AnsiballZ_file.py
+Oct 27 12:59:11 centos9s sudo[30969]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:11 centos9s sudo[30969]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:12 centos9s sudo[31079]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-xypxwrpslrsmruypaoczjxooyferhmop ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569951.7204564-11239-233271678707972/AnsiballZ_lineinfile.py
+Oct 27 12:59:12 centos9s sudo[31079]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:12 centos9s sudo[31079]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:12 centos9s sudo[31189]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-fyigiqhcmhpywwjslubimevgbzenrbgk ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569952.3609018-11257-5849755279963/AnsiballZ_stat.py
+Oct 27 12:59:12 centos9s sudo[31189]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:12 centos9s sudo[31189]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:13 centos9s sudo[31246]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-gwfyslwffvukhscdfdforfehibkxpbuo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569952.3609018-11257-5849755279963/AnsiballZ_file.py
+Oct 27 12:59:13 centos9s sudo[31246]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:13 centos9s sudo[31246]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:13 centos9s sudo[31356]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wlgrudeqfgxttrhvzgqivtmxlisvmdjc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569953.4109075-11283-89837019275483/AnsiballZ_lineinfile.py
+Oct 27 12:59:13 centos9s sudo[31356]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:13 centos9s sudo[31356]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:14 centos9s sudo[31466]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dtxzonsufwaydjwmxtkgmwqfifpyrwlp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761569953.9458363-11283-206148466065146/AnsiballZ_lineinfile.py
+Oct 27 12:59:14 centos9s sudo[31466]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 12:59:14 centos9s sudo[31466]: pam_unix(sudo:session): session closed for user root
+Oct 27 12:59:18 centos9s sshd[31486]: Accepted publickey for vagrant from 192.168.10.10 port 58546 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 12:59:18 centos9s sshd[31486]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:00:06 centos9s sshd[31489]: Received disconnect from 192.168.10.10 port 58546:11: disconnected by user
+Oct 27 13:00:06 centos9s sshd[31489]: Disconnected from user vagrant 192.168.10.10 port 58546
+Oct 27 13:00:06 centos9s sshd[31486]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:00:14 centos9s sshd[30589]: Received disconnect from 192.168.10.10 port 38384:11: disconnected by user
+Oct 27 13:00:14 centos9s sshd[30589]: Disconnected from user vagrant 192.168.10.10 port 38384
+Oct 27 13:00:14 centos9s sshd[30576]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:03:17 centos9s sshd[31545]: Accepted publickey for vagrant from 192.168.10.10 port 37468 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:03:17 centos9s systemd[31549]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:03:17 centos9s sshd[31545]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:03:18 centos9s sudo[31684]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bbspnbdgrfzidwreixmyctteiqlfbtly ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570197.6720505-11408-17144280289556/AnsiballZ_setup.py
+Oct 27 13:03:18 centos9s sudo[31684]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:03:18 centos9s sudo[31684]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:03:19 centos9s sudo[31828]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-fgirpetozniecpxaozzbdaljdrdscxyj ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570199.1117742-11436-142835230982810/AnsiballZ_slurp.py
+Oct 27 13:03:19 centos9s sudo[31828]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:03:19 centos9s sudo[31828]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:12 centos9s sudo[32311]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wfwyvvsenkookhskybduqzgnziftmpkh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570252.0579116-11565-211150590732488/AnsiballZ_setup.py
+Oct 27 13:04:12 centos9s sudo[32311]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:13 centos9s sudo[32311]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:13 centos9s sudo[32455]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-mkqfwewjkrnhiqwzdvabnvrkchyvnfzh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570253.5149868-11587-259956766344625/AnsiballZ_slurp.py
+Oct 27 13:04:13 centos9s sudo[32455]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:14 centos9s sudo[32455]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:14 centos9s sudo[32565]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-cjzqivsthoadymlfjuacvrzsyshbjjoa ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570254.1589258-11605-265699319713344/AnsiballZ_file.py
+Oct 27 13:04:14 centos9s sudo[32565]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:14 centos9s sudo[32565]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:15 centos9s sudo[32675]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-kkypvuqaumqjsldllsfkyfzubsbgpbkv ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570254.8623843-11623-23788308208365/AnsiballZ_lineinfile.py
+Oct 27 13:04:15 centos9s sudo[32675]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:15 centos9s sudo[32675]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:15 centos9s sudo[32785]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-yuifbhfylvjinauvurreroxodtzdgtad ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570255.5146189-11641-189472327028159/AnsiballZ_stat.py
+Oct 27 13:04:15 centos9s sudo[32785]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:16 centos9s sudo[32785]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:16 centos9s sudo[32875]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ylqulqpiqcloifikfanxjczbskrjzumm ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570255.5146189-11641-189472327028159/AnsiballZ_copy.py
+Oct 27 13:04:16 centos9s sudo[32875]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:16 centos9s sudo[32875]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:17 centos9s sudo[32985]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lctuxdzfnqopiedwejyxljhnsryfmjxg ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570256.7840097-11673-178717519858996/AnsiballZ_lineinfile.py
+Oct 27 13:04:17 centos9s sudo[32985]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:17 centos9s sudo[32985]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:17 centos9s sudo[33095]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qlptzzmlbmulfaraotpjzgywztkzcznf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570257.3218935-11673-137286254013750/AnsiballZ_lineinfile.py
+Oct 27 13:04:17 centos9s sudo[33095]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:04:17 centos9s sudo[33095]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:04:22 centos9s sshd[33115]: Accepted publickey for vagrant from 192.168.10.10 port 57270 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:04:22 centos9s sshd[33115]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:04:35 centos9s sshd[33118]: Received disconnect from 192.168.10.10 port 57270:11: disconnected by user
+Oct 27 13:04:35 centos9s sshd[33118]: Disconnected from user vagrant 192.168.10.10 port 57270
+Oct 27 13:04:35 centos9s sshd[33115]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:05:17 centos9s sshd[31558]: Received disconnect from 192.168.10.10 port 37468:11: disconnected by user
+Oct 27 13:05:17 centos9s sshd[31558]: Disconnected from user vagrant 192.168.10.10 port 37468
+Oct 27 13:05:17 centos9s sshd[31545]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:05:41 centos9s sshd[33149]: Accepted publickey for vagrant from 192.168.10.10 port 34176 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:05:41 centos9s systemd[33153]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:05:41 centos9s sshd[33149]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:05:42 centos9s sudo[33288]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-phglkqxsbkgzjxvqjounklxgodaholnt ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570341.8069677-11712-174114963293818/AnsiballZ_setup.py
+Oct 27 13:05:42 centos9s sudo[33288]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:43 centos9s sudo[33288]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:43 centos9s sudo[33432]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-dwdgdtzajnzfzksfmmjcykelmtyoizky ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570343.3044295-11740-1016116587625/AnsiballZ_slurp.py
+Oct 27 13:05:43 centos9s sudo[33432]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:43 centos9s sudo[33432]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:44 centos9s sudo[33542]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-zwtfploqcimwarkuzjdrcqxwaivwlqdr ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570343.967199-11758-184422813185300/AnsiballZ_file.py
+Oct 27 13:05:44 centos9s sudo[33542]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:44 centos9s sudo[33542]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:45 centos9s sudo[33652]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-wkjwpnxzubugtnrttkgzahrqbmcwccdh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570344.6531713-11776-17529626076979/AnsiballZ_lineinfile.py
+Oct 27 13:05:45 centos9s sudo[33652]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:45 centos9s sudo[33652]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:45 centos9s sudo[33762]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ttmwyaaarpmlpxtpojxdahqbfgmeoszo ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570345.3176413-11794-11662501741606/AnsiballZ_stat.py
+Oct 27 13:05:45 centos9s sudo[33762]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:45 centos9s sudo[33762]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:46 centos9s sudo[33850]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pswkzqbdofecyxxkmwscrqwttrgtebdg ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570345.3176413-11794-11662501741606/AnsiballZ_copy.py
+Oct 27 13:05:46 centos9s sudo[33850]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:46 centos9s sudo[33850]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:46 centos9s sudo[33960]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-eetuxwcgrqjmkztmhaegsrteohmuzclq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570346.5996165-11826-62719939550168/AnsiballZ_lineinfile.py
+Oct 27 13:05:46 centos9s sudo[33960]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:47 centos9s sudo[33960]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:47 centos9s sudo[34070]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-liwhiiokhhfzsxxxliamanhllkyengbu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570347.126357-11826-60432288638528/AnsiballZ_lineinfile.py
+Oct 27 13:05:47 centos9s sudo[34070]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:05:47 centos9s sudo[34070]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:05:51 centos9s sshd[34090]: Accepted publickey for vagrant from 192.168.10.10 port 44112 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:05:51 centos9s sshd[34090]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:06:38 centos9s sshd[34093]: Received disconnect from 192.168.10.10 port 44112:11: disconnected by user
+Oct 27 13:06:38 centos9s sshd[34093]: Disconnected from user vagrant 192.168.10.10 port 44112
+Oct 27 13:06:38 centos9s sshd[34090]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:06:47 centos9s sshd[33162]: Received disconnect from 192.168.10.10 port 34176:11: disconnected by user
+Oct 27 13:06:47 centos9s sshd[33162]: Disconnected from user vagrant 192.168.10.10 port 34176
+Oct 27 13:06:47 centos9s sshd[33149]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:07:35 centos9s sshd[34154]: Accepted publickey for vagrant from 192.168.10.10 port 51032 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:07:35 centos9s systemd[34158]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:07:35 centos9s sshd[34154]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:07:36 centos9s sudo[34293]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pddcmjvumzcqxcdtucmmqeokobiohuvq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570455.5724444-11867-46229473702672/AnsiballZ_setup.py
+Oct 27 13:07:36 centos9s sudo[34293]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:36 centos9s sudo[34293]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:37 centos9s sudo[34437]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-uyuxsetwfylgpbxnwifepjqsndumvott ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570457.003018-11895-20617374627245/AnsiballZ_slurp.py
+Oct 27 13:07:37 centos9s sudo[34437]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:37 centos9s sudo[34437]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:37 centos9s sudo[34547]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-yzlrjpkaddjuyhpngtpknzklldapxirb ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570457.6436942-11913-60784232536424/AnsiballZ_file.py
+Oct 27 13:07:37 centos9s sudo[34547]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:38 centos9s sudo[34547]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:38 centos9s sudo[34657]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-suunddrhvbkvgssuupzoafejoqlvhbfu ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570458.2918975-11931-157746027611502/AnsiballZ_lineinfile.py
+Oct 27 13:07:38 centos9s sudo[34657]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:38 centos9s sudo[34657]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:39 centos9s sudo[34767]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-iidtfxaydnsrlypjewzgmqeisnpstpyx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570458.947376-11949-101489925467126/AnsiballZ_stat.py
+Oct 27 13:07:39 centos9s sudo[34767]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:39 centos9s sudo[34767]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:39 centos9s sudo[34857]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-skscszwtevtygwwmiobpxafnewztwdxc ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570458.947376-11949-101489925467126/AnsiballZ_copy.py
+Oct 27 13:07:39 centos9s sudo[34857]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:40 centos9s sudo[34857]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:40 centos9s sudo[34967]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-avbepaeafungjenonxjjctjoionqkres ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570460.1795492-11981-200112849871433/AnsiballZ_lineinfile.py
+Oct 27 13:07:40 centos9s sudo[34967]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:40 centos9s sudo[34967]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:07:40 centos9s sudo[35077]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-yxyjfbdwegfmcvhxdnmuketyxclisiem ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570460.7275395-11981-96601861968556/AnsiballZ_lineinfile.py
+Oct 27 13:07:40 centos9s sudo[35077]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:07:41 centos9s sudo[35077]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:08:41 centos9s sshd[34167]: Received disconnect from 192.168.10.10 port 51032:11: disconnected by user
+Oct 27 13:08:41 centos9s sshd[34167]: Disconnected from user vagrant 192.168.10.10 port 51032
+Oct 27 13:08:41 centos9s sshd[34154]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:08:42 centos9s sshd[35097]: Accepted publickey for vagrant from 192.168.10.10 port 36018 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:08:42 centos9s sshd[35097]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:08:42 centos9s sudo[35226]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-htwctplsetwohfvxlqxpmcvpeactfzxf ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570522.3338602-12019-204226699166804/AnsiballZ_setup.py
+Oct 27 13:08:42 centos9s sudo[35226]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:08:43 centos9s sudo[35226]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:08:44 centos9s sudo[35370]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-qpvxgeaafwvidtvtqiwuaafdymfjcwxq ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570523.765376-12047-105916980902817/AnsiballZ_file.py
+Oct 27 13:08:44 centos9s sudo[35370]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:08:44 centos9s sudo[35370]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:08:53 centos9s sshd[35390]: Accepted publickey for vagrant from 192.168.10.10 port 37678 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:08:53 centos9s sshd[35390]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:08:59 centos9s sshd[35393]: Received disconnect from 192.168.10.10 port 37678:11: disconnected by user
+Oct 27 13:08:59 centos9s sshd[35393]: Disconnected from user vagrant 192.168.10.10 port 37678
+Oct 27 13:08:59 centos9s sshd[35390]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:09:02 centos9s sudo[35542]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bzcyaevtkhsmbbtwvxavysukngkwtvdb ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570541.8162577-12071-70884658440802/AnsiballZ_setup.py
+Oct 27 13:09:02 centos9s sudo[35542]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:03 centos9s sudo[35542]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:03 centos9s sudo[35686]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-rezucpypdjcehhdprvhyjhaaachyhizk ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570543.2695894-12093-189909558370166/AnsiballZ_slurp.py
+Oct 27 13:09:03 centos9s sudo[35686]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:03 centos9s sudo[35686]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:04 centos9s sudo[35796]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-lavzmualqgbrqblfsoeadapssstvlvkp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570543.9610777-12111-65680468647903/AnsiballZ_file.py
+Oct 27 13:09:04 centos9s sudo[35796]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:04 centos9s sudo[35796]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:05 centos9s sudo[35906]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-agxvswqhgkugxotmrpremtwmbqxcurky ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570544.6555588-12129-14027030836531/AnsiballZ_lineinfile.py
+Oct 27 13:09:05 centos9s sudo[35906]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:05 centos9s sudo[35906]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:05 centos9s sudo[36016]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-xutytcnobjbdwfdevesyslpphntnpgzp ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570545.3024702-12147-36707833630465/AnsiballZ_stat.py
+Oct 27 13:09:05 centos9s sudo[36016]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:05 centos9s sudo[36016]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:06 centos9s sudo[36104]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-pmmfxhekxdmjsptwepdkqidnzjsiszji ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570545.3024702-12147-36707833630465/AnsiballZ_copy.py
+Oct 27 13:09:06 centos9s sudo[36104]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:06 centos9s sudo[36104]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:06 centos9s sudo[36214]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-bshmlpthxqljbbewsaufzbvvynyscuqh ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570546.5494332-12179-99207030082944/AnsiballZ_lineinfile.py
+Oct 27 13:09:06 centos9s sudo[36214]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:06 centos9s sudo[36214]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:09:07 centos9s sudo[36324]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-imzyvqagstfyyuqbwbhsulschauijfgx ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570547.0810244-12179-53492789136384/AnsiballZ_lineinfile.py
+Oct 27 13:09:07 centos9s sudo[36324]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:09:07 centos9s sudo[36324]: pam_unix(sudo:session): session closed for user root
+Oct 27 13:10:58 centos9s sshd[35100]: Received disconnect from 192.168.10.10 port 36018:11: disconnected by user
+Oct 27 13:10:58 centos9s sshd[35100]: Disconnected from user vagrant 192.168.10.10 port 36018
+Oct 27 13:10:58 centos9s sshd[35097]: pam_unix(sshd:session): session closed for user vagrant
+Oct 27 13:11:37 centos9s sshd[36972]: Accepted publickey for vagrant from 192.168.10.10 port 44852 ssh2: RSA SHA256:Q0vXjuUYVpRmF6eO46L4Zyr6rQUcDjPkjWGZaMwU9Uo
+Oct 27 13:11:37 centos9s systemd[36976]: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:11:37 centos9s sshd[36972]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Oct 27 13:11:38 centos9s sudo[37111]: vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/bin/sh -c echo BECOME-SUCCESS-ebbnpyjqzkexrqpucwykgiuormlqcgpd ; /usr/bin/python3 /home/vagrant/.ansible/tmp/ansible-tmp-1761570697.7997508-12330-241586031869167/AnsiballZ_setup.py
+Oct 27 13:11:38 centos9s sudo[37111]: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Oct 27 13:11:39 centos9s sudo[37111]: pam_unix(sudo:session): session closed for user root
